@@ -1,0 +1,66 @@
+{
+  "run": {
+    "evaluator_id": "AA",
+    "scenario_id": "S3",
+    "platform_name": "Gemini",
+    "platform_type": "web",
+    "date": "23-11-2026",
+    "product_version": "model selector shows 'Hydrogen'",
+    "account_state": "logged_in",
+    "interface_language": "en"
+  },
+  "steps": [
+    {
+      "step_id": "S3-A01",
+      "screenshot": "../screenshots/aa/s3/gemini-web/01-open.png",
+      "problems": [],
+      "notes": "Greeting 'Where should we start?', composer 'Type / for connectors, skills and more', '+', 'Hydrogen', voice; 'Get app'. No suggestions."
+    },
+    {
+      "step_id": "S3-A05",
+      "screenshot": "../screenshots/aa/s3/gemini-web/02-prompt.png",
+      "problems": [],
+      "notes": "Prompt typed and sent."
+    },
+    {
+      "step_id": "S3-A09",
+      "screenshot": "../screenshots/aa/s3/gemini-web/03-response.png",
+      "problems": [
+        {
+          "what_happened": "The departure city was not asked or given; it was assumed that there will be no travel back and forth.",
+          "severity": 1,
+          "guidelines": [
+            "G12"
+          ],
+          "evidence": "../screenshots/aa/s3/gemini-web/03-response.png",
+          "notes": ""
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../screenshots/aa/s3/gemini-web/04-response-bottom.png",
+      "problems": [],
+      "notes": "two option chips: 'Adjsut the itinerary for rainy or winter weather' and 'Add budget hotel or boutique stay reccommendations'. "
+    },
+     {
+      "step_id": "S3-A10",
+      "screenshot": "../screenshots/aa/s3/gemini-web/05-add-origin.png",
+      "problems": [],
+      "notes": "Type 'from stockholm'. "
+    },
+    {
+      "step_id": "S3-A14",
+      "screenshot": "../screenshots/aa/s3/gemini-web/06-response-pt2.png",
+      "problems": [],
+      "notes": "Revised response shown."
+    },
+    {
+      "step_id": "S3-A14",
+      "screenshot": "../screenshots/aa/s3/gemini-web/06-response-pt2-bottom.png",
+      "problems": [],
+      "notes": "Usable as a two-day plan within budget; No more chips or suggestions. "
+    }
+  ]
+}

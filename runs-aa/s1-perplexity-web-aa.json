@@ -1,0 +1,71 @@
+{
+  "run": {
+    "evaluator_id": "AA",
+    "scenario_id": "S1",
+    "platform_name": "Perplexity",
+    "platform_type": "web",
+    "date": "23-11-2026",
+    "product_version": "free plan, 'Model' selector default, Search mode on",
+    "account_state": "logged_in",
+    "interface_language": "en"
+  },
+  "steps": [
+    {
+      "step_id": "S1-A01",
+      "screenshot": "../screenshots/aa/s1/perplexity-web/01-open.png",
+      "problems": [],
+      "notes": "Heading 'What do you want to know?', composer placeholder 'Type @ for connectors', Search / Computer switch (Search selected), 'Model' selector, voice. No examples, no capability entries. 'Free plan - Upgrade' badge."
+    },
+    {
+      "step_id": "S1-A05",
+      "screenshot": "../screenshots/aa/s1/perplexity-web/02-prompt-type.png",
+      "problems": [
+        {
+          "what_happened": "Autocomplete offers web-search completions of Kim's personal request ; they are unrelated to the task and cover the area under the composer while typing.",
+          "severity": 1,
+          "guidelines": [
+            "G4",
+            "G3"
+          ],
+          "evidence": "../screenshots/aa/s1/perplexity-web/02-prompt-type.png",
+          "notes": " It is disctacting "
+        }
+      ],
+      "notes": "While typing, a search-autocomplete list opens under the composer. The list disappears as typing continues."
+    },
+    {
+      "step_id": "S1-A16",
+      "screenshot": "../screenshots/aa/s1/perplexity-web/03-autotype-prompt.png",
+      "problems": [
+        {
+          "what_happened": "The insert arrow on an autocomplete row is too small to notice. User can accidentally click the row to select it, which sends the chat instead of letting the user continue to type.",
+          "severity": 2,
+          "guidelines": [
+            "G16"
+          ],
+          "evidence": "../screenshots/aa/s1/perplexity-web/03-autotype-prompt.png",
+          "notes": ""
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "step_id": "S1-A07",
+      "screenshot": "../screenshots/aa/s1/perplexity-web/04-type-prompt.png",
+      "problems": [],
+      "notes": " Complete writing the prompt,then click on arrow to send it."
+    },
+    {
+      "step_id": "S1-A08",
+      "screenshot": "../screenshots/aa/s1/perplexity-web/05-response.png",
+      "problems": [],
+      "notes": "Prompt shown as the user bubble at the top of an Answer / Links / Images view, Sources panel on the right."
+    },
+    {
+      "step_id": "S1-A11",
+      "screenshot": "../screenshots/aa/s1/perplexity-web/06-response-bottom.png",
+      "problems": [],
+      "notes": "Usable with light editing: subject, formal, short and placeholder."
+    }
+  ]
+}

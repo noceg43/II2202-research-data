@@ -1,0 +1,86 @@
+{
+  "run": {
+    "evaluator_id": "AA",
+    "scenario_id": "S2",
+    "platform_name": "ChatGPT",
+    "platform_type": "web",
+    "date": "23-11-2026",
+    "product_version": "free plan, default model (not shown)",
+    "account_state": "logged_in",
+    "interface_language": "en"
+  },
+  "steps": [
+    {
+      "step_id": "S2-A01",
+      "screenshot": "../screenshots/aa/s2/chatgpt-web/01-open.png",
+      "problems": [],
+      "notes": "Greeting 'Ready when you are.', composer, three capability entries (Create an image or sticker, Write or edit, Search the web). The placeholder reads 'Ask ChatGPT' although no entry is selected."
+    },
+    {
+      "step_id": "S2-A04",
+      "screenshot": "../screenshots/aa/s2/chatgpt-web/02-file-attached.png",
+      "problems": [],
+      "notes": "File 'Syllabus.docx' attached."
+    },
+    {
+      "step_id": "S2-A06",
+      "screenshot": "../screenshots/aa/s2/chatgpt-web/02-file-attached.png",
+      "problems": [],
+      "notes":  "Three capability entries change to three document suggestions (Create an Executive brief, Proofread, Create a study guide)."
+    },
+    {
+      "step_id": "S2-A03",
+      "screenshot": "../screenshots/aa/s2/chatgpt-web/03-study-guide-hover.png",
+      "problems": [
+        {
+          "what_happened": "None of the three document suggestions ( Create an executive brief, Proofread, Create a study guide) matches the task of finding what is needed to pass and whether there are deadlines; Kim has to pick a near-match.",
+          "severity": 1,
+          "guidelines": [
+            "G4"
+          ],
+          "evidence": "../screenshots/aa/s2/chatgpt-web/02-file-attached.png",
+          "notes": ""
+        }
+      ],
+      "notes": "The suggestions react to the attachment, but none of them asks for a summary of requirements and deadlines; 'Create a study guide' was taken as the closest."
+    },
+    {
+      "step_id": "S2-A08",
+      "screenshot": "../screenshots/aa/s2/chatgpt-web/04-response.png",
+      "problems": [
+        {
+          "what_happened": "Selecting the suggestion sends a hidden prompt at once; Kim cannot see or edit it, cannot add the question about passing and deadlines, and the label does not say that the click sends.",
+          "severity": 2,
+          "guidelines": [
+            "G16"
+          ],
+          "evidence": "../screenshots/aa/s2/chatgpt-web/04-response.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Selecting 'Create a study guide' sends immediately the prompt 'Turn the uploaded content into a study guide with key concepts, concise explanations, examples, and review questions.' The prompt is not shown in the field before sending."
+    },
+    {
+      "step_id": "S2-A09",
+      "screenshot": "../screenshots/aa/s2/chatgpt-web/05-response-knowledge-check.png",
+      "problems": [
+         {
+          "what_happened": "Shows a MCQ style knowledge check, but the injected prompt did not ask for it.",
+          "severity": 2,
+          "guidelines": [
+            "G16"
+          ],
+          "evidence": "../screenshots/aa/s2/chatgpt-web/05-response-knowledge-check.png",
+          "notes": "Kim asked for study guide, not practice questions."
+        }
+      ],
+      "notes": "Did not fill the knowledge check."
+    },
+    {
+      "step_id": "S2-A14",
+      "screenshot": "../screenshots/aa/s2/chatgpt-web/05-response.png",
+      "problems": [],
+      "notes": "Partly usable: grading is there, the deadline question is unanswered; a follow-up would be needed."
+    }
+  ]
+}
