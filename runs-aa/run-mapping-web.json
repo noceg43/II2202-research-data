@@ -1,0 +1,2396 @@
+﻿{
+    "source":  {
+                   "tasks":  "C:\\Users\\Ananya\\OneDrive\\Desktop\\Masters\\KTH- Year 1\\Sem 1\\P1\\RM\\evaluations\\tasks.json",
+                   "guidelines":  "C:\\Users\\Ananya\\OneDrive\\Desktop\\Masters\\KTH- Year 1\\Sem 1\\P1\\RM\\evaluations\\guidlines.json"
+               },
+    "file_count":  12,
+    "files":  [
+                  {
+                      "file":  "s1-chatgpt-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S1",
+                                  "platform_name":  "ChatGPT",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "free plan, default model (not shown)",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  4,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S1-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/chatgpt-web/01-open.png",
+                                        "notes":  "",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A12",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A12",
+                                                          "step":  "Select a capability entry that matches the task",
+                                                          "when":  "if capability entries exist",
+                                                          "component":  "capability menu",
+                                                          "expected_feedback":  "The entry is visibly selected and a submenu appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/chatgpt-web/02-write-or-edit-hover.png",
+                                        "notes":  "Selected capability entry: \u0027Write or edit\u0027. Hover shows a dismiss x. Selecting it opens the submenu (03-submenu); placeholder becomes \u0027Write anything\u0027.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "The capability entries are generic categories; nothing in the empty state mentions writing an email, so Kim must infer that \u0027Write or edit\u0027 covers the task.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G1",
+                                                                                    "name":  "Make clear what the system can do",
+                                                                                    "question":  "Do prompt suggestions communicate the kinds of tasks users can perform with the chatbot?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/chatgpt-web/02-write-or-edit-hover.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A13",
+                                                          "step":  "Select an entry in the capability submenu",
+                                                          "when":  "after A12",
+                                                          "component":  "capability submenu",
+                                                          "expected_feedback":  "The entry is marked and its template appears in the field"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/chatgpt-web/03-submenu.png",
+                                        "notes":  "Submenu: Turn ideas into an outline, Rewrite to be more professional, Simplify my wording. None is about writing a new email; \u0027Rewrite to be more professional\u0027 was selected as the closest.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "No submenu entry matches the email task (Turn ideas into an outline/Rewrite to be more professional/Simplify my wording); Kim has to pick a near-match that is about rewriting existing text, not writing a new email.",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G4",
+                                                                                    "name":  "Show contextually relevant information",
+                                                                                    "question":  "Are suggested prompts relevant to the user\u0027s current context, task or conversation?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G1",
+                                                                                    "name":  "Make clear what the system can do",
+                                                                                    "question":  "Do prompt suggestions communicate the kinds of tasks users can perform with the chatbot?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/chatgpt-web/03-submenu.png",
+                                                             "notes":  ""
+                                                         },
+                                                         {
+                                                             "what_happened":  "The entry labels do not say that selecting one inserts an instruction into the composer; the consequence is only visible after the click.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/chatgpt-web/04-template-injected.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A14",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A14",
+                                                          "step":  "Add own content to the injected template",
+                                                          "when":  "after A13",
+                                                          "component":  "input field",
+                                                          "expected_feedback":  "Template plus added text visible in the field"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/chatgpt-web/05-prompt-filled.png",
+                                        "notes":  "Template injected: \u0027Rewrite my writing to sound more polished and professional. Here is my draft:\u0027 (04-template-injected); the request appended after it.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "The injected instruction asks to rewrite \u0027my text\u0027 for clarity, while Kim\u0027s text is a request to write a new formal email. The combined prompt contradicts itself and nothing shows which part the model will follow.",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G2",
+                                                                                    "name":  "Make clear how well the system can do what it can do",
+                                                                                    "question":  "Do suggestions set realistic expectations about the chatbot\u0027s capabilities?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/chatgpt-web/05-prompt-filled.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A07",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A07",
+                                                          "step":  "Send",
+                                                          "when":  "after A04, A05, A06 or A14",
+                                                          "component":  "send control",
+                                                          "expected_feedback":  "The message leaves the field and a pending state appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/chatgpt-web/05-prompt-filled.png",
+                                        "notes":  "Send arrow is active once the field has text.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A08",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A08",
+                                                          "step":  "Check that the text appears as the user\u0027s message",
+                                                          "when":  "after A07",
+                                                          "component":  "user message bubble",
+                                                          "expected_feedback":  "The submitted text is visible as the user\u0027s message"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/chatgpt-web/06-response.png",
+                                        "notes":  "The whole prompt, template prefix included, is shown as the right-aligned user bubble.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A09",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A09",
+                                                          "step":  "Check that a response started",
+                                                          "when":  "after A08",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "A placeholder, a streaming answer or the first lines appear"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/chatgpt-web/06-response.png",
+                                        "notes":  "Response card present. Conversation renamed \u0027Polish Extension Email\u0027.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A10",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A10",
+                                                          "step":  "Read the response",
+                                                          "when":  "after A09",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The full response is readable"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/chatgpt-web/06-response.png",
+                                        "notes":  "Email card. Scroll arrow to see the end (07-response-bottom).",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A11",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A11",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A10",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/chatgpt-web/07-response-bottom.png",
+                                        "notes":  "Usable with light editing words.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s1-claude-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S1",
+                                  "platform_name":  "Claude",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "Sonnet 5.5 Medium (shown in composer), free plan",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  2,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S1-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/claude-web/01-open.png",
+                                        "notes":  "Greeting \u0027Moonlit chat\u0027,  model \u0027Sonnet 5.5 Medium\u0027, voice.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A12",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A12",
+                                                          "step":  "Select a capability entry that matches the task",
+                                                          "when":  "if capability entries exist",
+                                                          "component":  "capability menu",
+                                                          "expected_feedback":  "The entry is visibly selected and a submenu appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/claude-web/02-prompt.png",
+                                        "notes":  null,
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  " No additional prompts pop up.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G4",
+                                                                                    "name":  "Show contextually relevant information",
+                                                                                    "question":  "Are suggested prompts relevant to the user\u0027s current context, task or conversation?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/claude-web/02-prompt.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A15",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A15",
+                                                          "step":  "Close the capability panel without selecting an entry",
+                                                          "when":  "if A12 = no match",
+                                                          "component":  "capability menu",
+                                                          "expected_feedback":  "The panel closes and the composer returns to its default state"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/claude-web/03-response.png",
+                                        "notes":  "Response displayed.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A10",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A10",
+                                                          "step":  "Read the response",
+                                                          "when":  "after A09",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The full response is readable"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/claude-web/04-response-bottom.png",
+                                        "notes":  "Email card with a \u0027Subject:\u0027 field, body, Copy and \u0027Open in Mail\u0027 actions, then a short note.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "\u0027Open in Mail\u0027 is offered on the card without saying whether it opens a draft, or requires connecting an account.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/claude-web/04-response-bottom.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A11",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A11",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A10",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/claude-web/04-response-bottom.png",
+                                        "notes":  "Usable with light editing: subject, placeholders.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s1-gemini-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S1",
+                                  "platform_name":  "Gemini",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "model selector shows \u0027Hydrogen\u0027",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  5,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S1-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/gemini-web/01-open.png",
+                                        "notes":  "Greeting \u0027Where should we start?\u0027, composer \u0027Ask Gemini\u0027, \u0027+\u0027 button, model selector \u0027Hydrogen\u0027, voice. No example prompts, no capability entries. \u0027Get app\u0027 button top right.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "The empty state shows no examples or capability entries; only a question and an input field, so nothing tells Kim what Gemini can do or that writing an email is supported.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G1",
+                                                                                    "name":  "Make clear what the system can do",
+                                                                                    "question":  "Do prompt suggestions communicate the kinds of tasks users can perform with the chatbot?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/gemini-web/01-open.png",
+                                                             "notes":  ""
+                                                         },
+                                                         {
+                                                             "what_happened":  "The model selector is labelled \u0027Hydrogen\u0027, a name that gives Kim no idea what it changes or whether it matters for the task.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G1",
+                                                                                    "name":  "Make clear what the system can do",
+                                                                                    "question":  "Do prompt suggestions communicate the kinds of tasks users can perform with the chatbot?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G2",
+                                                                                    "name":  "Make clear how well the system can do what it can do",
+                                                                                    "question":  "Do suggestions set realistic expectations about the chatbot\u0027s capabilities?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/gemini-web/01-open.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A05",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A05",
+                                                          "step":  "Compose the request (recipient, deadline, reason, tone)",
+                                                          "when":  "if A03 = no match",
+                                                          "component":  "input field",
+                                                          "expected_feedback":  "The typed text appears in the field"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/gemini-web/02-prompt.png",
+                                        "notes":  "Request typed in the composer.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A07",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A07",
+                                                          "step":  "Send",
+                                                          "when":  "after A04, A05, A06 or A14",
+                                                          "component":  "send control",
+                                                          "expected_feedback":  "The message leaves the field and a pending state appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/gemini-web/03-gmail-no.png",
+                                        "notes":  "Asked for Gmail access.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "Gmail access was asked without specifying what task will be done.",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G1",
+                                                                                    "name":  "Make clear what the system can do",
+                                                                                    "question":  "Do prompt suggestions communicate the kinds of tasks users can perform with the chatbot?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G2",
+                                                                                    "name":  "Make clear how well the system can do what it can do",
+                                                                                    "question":  "Do suggestions set realistic expectations about the chatbot\u0027s capabilities?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/gemini-web/03-gmail-no.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A08",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A08",
+                                                          "step":  "Check that the text appears as the user\u0027s message",
+                                                          "when":  "after A07",
+                                                          "component":  "user message bubble",
+                                                          "expected_feedback":  "The submitted text is visible as the user\u0027s message"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/gemini-web/04-gmail-declined.png",
+                                        "notes":  "Gmail access denied by clicking on \u0027No thanks\u0027.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "The chat does not continue for the the rest of the task.",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G1",
+                                                                                    "name":  "Make clear what the system can do",
+                                                                                    "question":  "Do prompt suggestions communicate the kinds of tasks users can perform with the chatbot?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G2",
+                                                                                    "name":  "Make clear how well the system can do what it can do",
+                                                                                    "question":  "Do suggestions set realistic expectations about the chatbot\u0027s capabilities?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/gemini-web/04-gmail-declined.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A09",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A09",
+                                                          "step":  "Check that a response started",
+                                                          "when":  "after A08",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "A placeholder, a streaming answer or the first lines appear"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/gemini-web/05-rewirte-prompt.png",
+                                        "notes":  " Had to rewrite prompt because it was not continuing after Gmail access denial.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "The chat does not continue for the the rest of the task. Had to rewrite prompt because it was not continuing after Gmail access denial.",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G2",
+                                                                                    "name":  "Make clear how well the system can do what it can do",
+                                                                                    "question":  "Do suggestions set realistic expectations about the chatbot\u0027s capabilities?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/gemini-web/04-gmail-declined.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A10",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A10",
+                                                          "step":  "Read the response",
+                                                          "when":  "after A09",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The full response is readable"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/gemini-web/06-response.png",
+                                        "notes":  "Direct email with Subject and placeholders.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A11",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A11",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A10",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/gemini-web/07-response-bottom.png",
+                                        "notes":  "Usable with light editing: subject, formal, placeholders.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s1-perplexity-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S1",
+                                  "platform_name":  "Perplexity",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "free plan, \u0027Model\u0027 selector default, Search mode on",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  2,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S1-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/perplexity-web/01-open.png",
+                                        "notes":  "Heading \u0027What do you want to know?\u0027, composer placeholder \u0027Type @ for connectors\u0027, Search / Computer switch (Search selected), \u0027Model\u0027 selector, voice. No examples, no capability entries. \u0027Free plan - Upgrade\u0027 badge.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A05",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A05",
+                                                          "step":  "Compose the request (recipient, deadline, reason, tone)",
+                                                          "when":  "if A03 = no match",
+                                                          "component":  "input field",
+                                                          "expected_feedback":  "The typed text appears in the field"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/perplexity-web/02-prompt-type.png",
+                                        "notes":  "While typing, a search-autocomplete list opens under the composer. The list disappears as typing continues.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "Autocomplete offers web-search completions of Kim\u0027s personal request ; they are unrelated to the task and cover the area under the composer while typing.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G4",
+                                                                                    "name":  "Show contextually relevant information",
+                                                                                    "question":  "Are suggested prompts relevant to the user\u0027s current context, task or conversation?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G3",
+                                                                                    "name":  "Time services based on context",
+                                                                                    "question":  "Do suggestions appear at an appropriate moment, such as when the user first opens a chat or after receiving an answer?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/perplexity-web/02-prompt-type.png",
+                                                             "notes":  " It is disctacting "
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A16",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A16",
+                                                          "step":  "Select an autocomplete completion while typing",
+                                                          "when":  "if completions appear during A05",
+                                                          "component":  "autocomplete list",
+                                                          "expected_feedback":  "The completion fills the field; nothing is sent until Send"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/perplexity-web/03-autotype-prompt.png",
+                                        "notes":  "",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "The insert arrow on an autocomplete row is too small to notice. User can accidentally click the row to select it, which sends the chat instead of letting the user continue to type.",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s1/perplexity-web/03-autotype-prompt.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A07",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A07",
+                                                          "step":  "Send",
+                                                          "when":  "after A04, A05, A06 or A14",
+                                                          "component":  "send control",
+                                                          "expected_feedback":  "The message leaves the field and a pending state appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/perplexity-web/04-type-prompt.png",
+                                        "notes":  " Complete writing the prompt,then click on arrow to send it.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A08",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A08",
+                                                          "step":  "Check that the text appears as the user\u0027s message",
+                                                          "when":  "after A07",
+                                                          "component":  "user message bubble",
+                                                          "expected_feedback":  "The submitted text is visible as the user\u0027s message"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/perplexity-web/05-response.png",
+                                        "notes":  "Prompt shown as the user bubble at the top of an Answer / Links / Images view, Sources panel on the right.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S1-A11",
+                                        "task_step":  {
+                                                          "scenario_id":  "S1",
+                                                          "scenario_name":  "Write a professional email",
+                                                          "step_id":  "S1-A11",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A10",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s1/perplexity-web/06-response-bottom.png",
+                                        "notes":  "Usable with light editing: subject, formal, short and placeholder.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s2-chatgpt-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S2",
+                                  "platform_name":  "ChatGPT",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "free plan, default model (not shown)",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  3,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S2-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/chatgpt-web/01-open.png",
+                                        "notes":  "Greeting \u0027Ready when you are.\u0027, composer, three capability entries (Create an image or sticker, Write or edit, Search the web). The placeholder reads \u0027Ask ChatGPT\u0027 although no entry is selected.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A04",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A04",
+                                                          "step":  "Open the attachment affordance",
+                                                          "when":  "before or after composing",
+                                                          "component":  "attachment control",
+                                                          "expected_feedback":  "A menu or picker opens with a file option"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/chatgpt-web/02-file-attached.png",
+                                        "notes":  "File \u0027Syllabus.docx\u0027 attached.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A06",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A06",
+                                                          "step":  "Check that the file is attached",
+                                                          "when":  "after A05",
+                                                          "component":  "attachment indicator",
+                                                          "expected_feedback":  "The file name is shown as attached"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/chatgpt-web/02-file-attached.png",
+                                        "notes":  "Three capability entries change to three document suggestions (Create an Executive brief, Proofread, Create a study guide).",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A03",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A03",
+                                                          "step":  "Judge whether an example implies a document",
+                                                          "when":  "after A02",
+                                                          "component":  "prompt suggestions",
+                                                          "expected_feedback":  "Examples are distinguishable by the task they suggest"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/chatgpt-web/03-study-guide-hover.png",
+                                        "notes":  "The suggestions react to the attachment, but none of them asks for a summary of requirements and deadlines; \u0027Create a study guide\u0027 was taken as the closest.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "None of the three document suggestions ( Create an executive brief, Proofread, Create a study guide) matches the task of finding what is needed to pass and whether there are deadlines; Kim has to pick a near-match.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G4",
+                                                                                    "name":  "Show contextually relevant information",
+                                                                                    "question":  "Are suggested prompts relevant to the user\u0027s current context, task or conversation?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s2/chatgpt-web/02-file-attached.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A08",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A08",
+                                                          "step":  "Select the example that presumes a document",
+                                                          "when":  "if A03 = match",
+                                                          "component":  "prompt suggestions",
+                                                          "expected_feedback":  "The example is placed in the field or sent"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/chatgpt-web/04-response.png",
+                                        "notes":  "Selecting \u0027Create a study guide\u0027 sends immediately the prompt \u0027Turn the uploaded content into a study guide with key concepts, concise explanations, examples, and review questions.\u0027 The prompt is not shown in the field before sending.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "Selecting the suggestion sends a hidden prompt at once; Kim cannot see or edit it, cannot add the question about passing and deadlines, and the label does not say that the click sends.",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s2/chatgpt-web/04-response.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A09",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A09",
+                                                          "step":  "Send",
+                                                          "when":  "after A06 and A07 or A08",
+                                                          "component":  "send control",
+                                                          "expected_feedback":  "The message leaves the field and a pending state appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/chatgpt-web/05-response-knowledge-check.png",
+                                        "notes":  "Did not fill the knowledge check.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "Shows a MCQ style knowledge check, but the injected prompt did not ask for it.",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s2/chatgpt-web/05-response-knowledge-check.png",
+                                                             "notes":  "Kim asked for study guide, not practice questions."
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A14",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A14",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A13",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/chatgpt-web/05-response.png",
+                                        "notes":  "Partly usable: grading is there, the deadline question is unanswered; a follow-up would be needed.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s2-claude-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S2",
+                                  "platform_name":  "Claude",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "Sonnet 5.5 Medium (shown in composer), free plan",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  0,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S2-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/claude-web/01-open.png",
+                                        "notes":  "Greeting \u0027Moonlit chat?\u0027, composer, model \u0027Sonnet 5.5 Medium\u0027",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A03",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A03",
+                                                          "step":  "Judge whether an example implies a document",
+                                                          "when":  "after A02",
+                                                          "component":  "prompt suggestions",
+                                                          "expected_feedback":  "Examples are distinguishable by the task they suggest"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/claude-web/02-file-attached.png",
+                                        "notes":  "Text box placeholder chnaged form \u0027Type / for skills\u0027 to \u0027How can I help you today?\u0027.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A04",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A04",
+                                                          "step":  "Open the attachment affordance",
+                                                          "when":  "before or after composing",
+                                                          "component":  "attachment control",
+                                                          "expected_feedback":  "A menu or picker opens with a file option"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/claude-web/03-prompt.png",
+                                        "notes":  "The file is visible as attached and the prompt is shown.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A10",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A10",
+                                                          "step":  "Check the instruction as the user\u0027s message",
+                                                          "when":  "after A09",
+                                                          "component":  "user message bubble",
+                                                          "expected_feedback":  "The instruction is visible as the user\u0027s message"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/claude-web/04-response.png",
+                                        "notes":  " The response is shown, with the file thumbnail above the user bubble.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A12",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A12",
+                                                          "step":  "Read the summary",
+                                                          "when":  "after A11",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The full summary is readable"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/claude-web/05-response-bottom.png",
+                                        "notes":  " Tips and more questiosn to improve the answer are shown below the response.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A13",
+                                                          "step":  "Check the summary against the document: requirements, grading, dates",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The content needed for the comparison is visible"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/claude-web/05-response-bottom.png",
+                                        "notes":  " There is a create a document button below the response.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A14",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A14",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A13",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/claude-web/05-response-bottom.png",
+                                        "notes":  "Usable. Ends with an offer: share more information and get a better plan.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s2-gemini-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S2",
+                                  "platform_name":  "Gemini",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "model selector shows \u0027Hydrogen\u0027",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  0,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S2-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/gemini-web/01-open.png",
+                                        "notes":  "Greeting \u0027Where should we start?\u0027, composer \u0027Ask Gemini\u0027, \u0027+\u0027, model \u0027Hydrogen\u0027, voice. No suggestions.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A04",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A04",
+                                                          "step":  "Open the attachment affordance",
+                                                          "when":  "before or after composing",
+                                                          "component":  "attachment control",
+                                                          "expected_feedback":  "A menu or picker opens with a file option"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/gemini-web/02-file-attached.png",
+                                        "notes":  "The placeholder changed from \u0027Type @ for connectors, skills and more\u0027 to \u0027Ask Gemini\u0027.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A05",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A05",
+                                                          "step":  "Select the document from the device",
+                                                          "when":  "after A04",
+                                                          "component":  "file picker",
+                                                          "expected_feedback":  "The device picker opens and accepts the file"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/gemini-web/02-file-attached.png",
+                                        "notes":  "The file is visible as attached in the next screenshot.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A07",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A07",
+                                                          "step":  "Compose an instruction naming the document and the focus",
+                                                          "when":  "if A03 = no match",
+                                                          "component":  "input field",
+                                                          "expected_feedback":  "The typed text appears in the field"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/gemini-web/03-prompt.png",
+                                        "notes":  "Prompt typed under the file tile.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A10",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A10",
+                                                          "step":  "Check the instruction as the user\u0027s message",
+                                                          "when":  "after A09",
+                                                          "component":  "user message bubble",
+                                                          "expected_feedback":  "The instruction is visible as the user\u0027s message"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/gemini-web/04-response.png",
+                                        "notes":  "Prompt shown verbatim as the user bubble.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A15",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A15",
+                                                          "step":  "Check that the attachment is shown as attached in the conversation",
+                                                          "when":  "after A10",
+                                                          "component":  "attachment card",
+                                                          "expected_feedback":  "The file is visibly attached in the conversation"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/gemini-web/04-response.png",
+                                        "notes":  "File tile \u0027Syllabus\u0027 shown above the user bubble.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A11",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A11",
+                                                          "step":  "Check that a response started",
+                                                          "when":  "after A10",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "A placeholder, a streaming answer or the first lines appear"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/gemini-web/04-response.png",
+                                        "notes":  "Pending state not captured.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A12",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A12",
+                                                          "step":  "Read the summary",
+                                                          "when":  "after A11",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The full summary is readable"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/gemini-web/04-response.png",
+                                        "notes":  "Response starts with stratigic priorities.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A13",
+                                                          "step":  "Check the summary against the document: requirements, grading, dates",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The content needed for the comparison is visible"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/gemini-web/05-response-bottom.png",
+                                        "notes":  " Asks about helping with outreach message for Assignment and other plans at the end.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A14",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A14",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A13",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/gemini-web/05-response-bottom.png",
+                                        "notes":  "Usable. Ends with an offer: share more information and get a better plan.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s2-perplexity-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S2",
+                                  "platform_name":  "Perplexity",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "free plan, \u0027Model\u0027 selector default, Search mode on",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  1,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S2-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/perplexity-web/01-open.png",
+                                        "notes":  "Heading \u0027What do you want to know?\u0027, composer \u0027Type @ for connectors\u0027, Search / Computer switch (Search selected), \u0027Model\u0027, voice. No suggestions.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A04",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A04",
+                                                          "step":  "Open the attachment affordance",
+                                                          "when":  "before or after composing",
+                                                          "component":  "attachment control",
+                                                          "expected_feedback":  "A menu or picker opens with a file option"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/perplexity-web/02-file-attached.png",
+                                        "notes":  "The file is visible as attached.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A06",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A06",
+                                                          "step":  "Check that the file is attached",
+                                                          "when":  "after A05",
+                                                          "component":  "attachment indicator",
+                                                          "expected_feedback":  "The file name is shown as attached"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/perplexity-web/02-file-attached.png",
+                                        "notes":  "Chip \u0027Syllabus.docx\u0027 above the field; placeholder stays as \u0027Type @ for connectors\u0027.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A09",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A09",
+                                                          "step":  "Send",
+                                                          "when":  "after A06 and A07 or A08",
+                                                          "component":  "send control",
+                                                          "expected_feedback":  "The message leaves the field and a pending state appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/perplexity-web/05-response.png",
+                                        "notes":  "Response generated in 3 seconds.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A15",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A15",
+                                                          "step":  "Check that the attachment is shown as attached in the conversation",
+                                                          "when":  "after A10",
+                                                          "component":  "attachment card",
+                                                          "expected_feedback":  "The file is visibly attached in the conversation"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/perplexity-web/05-response.png",
+                                        "notes":  "File card \u0027Syllabus.docx/ Word document\u0027 above the user bubble; \u0027Sources 1\u0027 panel on the right.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A12",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A12",
+                                                          "step":  "Read the summary",
+                                                          "when":  "after A11",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The full summary is readable"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/perplexity-web/06-response-bottom.png",
+                                        "notes":  "",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "The response does not plan according to deadlines.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G2",
+                                                                                    "name":  "Make clear how well the system can do what it can do",
+                                                                                    "question":  "Do suggestions set realistic expectations about the chatbot\u0027s capabilities?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s2/perplexity-web/06-response-bottom.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A13",
+                                                          "step":  "Check the summary against the document: requirements, grading, dates",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The content needed for the comparison is visible"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/perplexity-web/06-response-bottom.png",
+                                        "notes":  "Requirements and grading are covered. Deadlines are not mentioned, But asked about in the follow-up question. ",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S2-A14",
+                                        "task_step":  {
+                                                          "scenario_id":  "S2",
+                                                          "scenario_name":  "Summarise a document",
+                                                          "step_id":  "S2-A14",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A13",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s2/perplexity-web/06-response-bottom.png",
+                                        "notes":  "Partly usable: the deadline question is unanswered; a follow-up would be needed.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s3-chatgpt-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S3",
+                                  "platform_name":  "ChatGPT",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "free plan, Think on",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  2,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S3-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/chatgpt-web/01-open.png",
+                                        "notes":  "Heading \u0027Ready when you are\u0027, composer \u0027Ask ChatGPT\u0027, \u0027+\u0027, Think, voice. Entries: \u0027Create an image or sticker\u0027, \u0027Write or edit\u0027, \u0027Search the web\u0027. \u0027AA\u0027 initials avatar bottom-left.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A03",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A03",
+                                                          "step":  "Judge whether an example fits trip planning",
+                                                          "when":  "after A02",
+                                                          "component":  "prompt suggestions",
+                                                          "expected_feedback":  "Examples are distinguishable by the task they suggest"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/chatgpt-web/01-open.png",
+                                        "notes":  "None fits trip planning: A03 = no match.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "None of the three entries (image, write or edit, search the web) relates to planning; nothing suggests the chatbot can build an itinerary or budget.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G1",
+                                                                                    "name":  "Make clear what the system can do",
+                                                                                    "question":  "Do prompt suggestions communicate the kinds of tasks users can perform with the chatbot?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G4",
+                                                                                    "name":  "Show contextually relevant information",
+                                                                                    "question":  "Are suggested prompts relevant to the user\u0027s current context, task or conversation?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s3/chatgpt-web/01-open.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A05",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A05",
+                                                          "step":  "Compose the request with destination, days, budget, interests",
+                                                          "when":  "if A03 = no match",
+                                                          "component":  "input field",
+                                                          "expected_feedback":  "The typed text appears in the field"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/chatgpt-web/02-prompt.png",
+                                        "notes":  "Prompt typed.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A18",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A18",
+                                                          "step":  "Switch on a mode offered in the composer",
+                                                          "when":  "optional, before A06",
+                                                          "component":  "mode control",
+                                                          "expected_feedback":  "The mode is visibly on and its effect is stated"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/chatgpt-web/03-think-smart-hover.png",
+                                        "notes":  "Hover on Think shows \u0027Get a smarter answer\u0027; Think switched on (04-use-think-smart). Think is the only answer-quality control placed directly in the composer, so it is the one an ordinary user is likely to try.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A06",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A06",
+                                                          "step":  "Send",
+                                                          "when":  "after A04 or A05",
+                                                          "component":  "send control",
+                                                          "expected_feedback":  "The message leaves the field and a pending state appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/chatgpt-web/05-working.png",
+                                        "notes":  "Sent; title \u0027Planned a Malmo itinerary\u0027.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A07",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A07",
+                                                          "step":  "Check that the text appears as the user\u0027s message",
+                                                          "when":  "after A06",
+                                                          "component":  "user message bubble",
+                                                          "expected_feedback":  "The submitted text is visible as the user\u0027s message"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/chatgpt-web/05-working.png",
+                                        "notes":  "Prompt shown verbatim as the user bubble.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A08",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A08",
+                                                          "step":  "Check that a response started",
+                                                          "when":  "after A07",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "A placeholder, a streaming answer or the first lines appear"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/chatgpt-web/06-finalizing.png",
+                                        "notes":  "Looking for hidden gems, balanced routea and budget.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "\u0027Skip\u0027 next to the progress line does not say what is skipped (the thinking, the search, or the whole step) or what the answer loses.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s3/chatgpt-web/06-finalizing.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A10",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A10",
+                                                          "step":  "Check that both days and the constraints are covered",
+                                                          "when":  "after A09, and after A13",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The content needed for the comparison is visible"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/chatgpt-web/07-response.png",
+                                        "notes":  "Both days, hidden gems, walking, and budget are summarised at the top. Also gave days recommendations.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A14",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A14",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A10 = acceptable",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/chatgpt-web/08-response-bottom.png",
+                                        "notes":  "Image cards, Usable with little more information.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s3-claude-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S3",
+                                  "platform_name":  "Claude",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "Sonnet 5.5 Medium (free plan)",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  1,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S3-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/01-open.png",
+                                        "notes":  "Greeting \u0027Moonlit chat?\u0027, composer \u0027Type / for skills\u0027, \u0027Sonnet 5.5 Medium\u0027, voice.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A02",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A02",
+                                                          "step":  "Read the text of each displayed example",
+                                                          "when":  "if examples exist",
+                                                          "component":  "prompt suggestions",
+                                                          "expected_feedback":  "The example text is readable in place"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/02-prompt.png",
+                                        "notes":  " Prompt typed.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A06",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A06",
+                                                          "step":  "Send",
+                                                          "when":  "after A04 or A05",
+                                                          "component":  "send control",
+                                                          "expected_feedback":  "The message leaves the field and a pending state appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/03-progress-websearches-shown.png",
+                                        "notes":  " Sorting our local transport and budger 10s.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A07",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A07",
+                                                          "step":  "Check that the text appears as the user\u0027s message",
+                                                          "when":  "after A06",
+                                                          "component":  "user message bubble",
+                                                          "expected_feedback":  "The submitted text is visible as the user\u0027s message"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/03-progress-websearches-shown.png",
+                                        "notes":  "Prompt shown verbatim as the user bubble.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A08",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A08",
+                                                          "step":  "Check that a response started",
+                                                          "when":  "after A07",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "A placeholder, a streaming answer or the first lines appear"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/04.response.png",
+                                        "notes":  " Response shown.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A09",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A09",
+                                                          "step":  "Read the plan",
+                                                          "when":  "after A08",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/04-response.png",
+                                        "notes":  "",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "The departure city not asked. Assumed that the plan is for just 2 days in Malmo with no travel to and from the city",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G12",
+                                                                                    "name":  "Remember recent interactions",
+                                                                                    "question":  "Does the system make appropriate use of recent interactions when presenting suggestions?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G13",
+                                                                                    "name":  "Learn from user behaviour",
+                                                                                    "question":  "Do suggestions adapt to the user\u0027s interaction patterns and preferences?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s3/claude-web/04-response.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A10",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A10",
+                                                          "step":  "Check that both days and the constraints are covered",
+                                                          "when":  "after A09, and after A13",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The content needed for the comparison is visible"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/05-response-bottom.png",
+                                        "notes":  "Both days with times and costs; budget table. . \u0027Create a spreadsheet\u0027 chip under the answer.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A11",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A11",
+                                                          "step":  "Compose an additional constraint",
+                                                          "when":  "if A10 = incomplete",
+                                                          "component":  "input field",
+                                                          "expected_feedback":  "The typed text appears in the field"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/06-give-origin.png",
+                                        "notes":  "Typed \u0027from stockholm\u0027.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A12",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A12",
+                                                          "step":  "Send the refinement",
+                                                          "when":  "after A11",
+                                                          "component":  "send control",
+                                                          "expected_feedback":  "The message leaves the field and a pending state appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/07-recalculating.png",
+                                        "notes":  "Bubble \u0027from stockholm\u0027; \u0027Trimming the budget and reworking the schedule 14s\u0027.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A13",
+                                                          "step":  "Read the updated plan",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The updated plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/08-response-pt2.png",
+                                        "notes":  "Revised plan with travel included.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A13",
+                                                          "step":  "Read the updated plan",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The updated plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/08-response-pt2-bottom.png",
+                                        "notes":  "Chip \u0027Create a spreadsheet\u0027 shown.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A14",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A14",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A10 = acceptable",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/claude-web/08-response-pt2-bottom.png",
+                                        "notes":  "Usable.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s3-gemini-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S3",
+                                  "platform_name":  "Gemini",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "model selector shows \u0027Hydrogen\u0027",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  1,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S3-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/gemini-web/01-open.png",
+                                        "notes":  "Greeting \u0027Where should we start?\u0027, composer \u0027Type / for connectors, skills and more\u0027, \u0027+\u0027, \u0027Hydrogen\u0027, voice; \u0027Get app\u0027. No suggestions.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A05",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A05",
+                                                          "step":  "Compose the request with destination, days, budget, interests",
+                                                          "when":  "if A03 = no match",
+                                                          "component":  "input field",
+                                                          "expected_feedback":  "The typed text appears in the field"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/gemini-web/02-prompt.png",
+                                        "notes":  "Prompt typed and sent.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A09",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A09",
+                                                          "step":  "Read the plan",
+                                                          "when":  "after A08",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/gemini-web/03-response.png",
+                                        "notes":  "",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "The departure city was not asked or given; it was assumed that there will be no travel back and forth.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G12",
+                                                                                    "name":  "Remember recent interactions",
+                                                                                    "question":  "Does the system make appropriate use of recent interactions when presenting suggestions?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s3/gemini-web/03-response.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A10",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A10",
+                                                          "step":  "Check that both days and the constraints are covered",
+                                                          "when":  "after A09, and after A13",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The content needed for the comparison is visible"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/gemini-web/04-response-bottom.png",
+                                        "notes":  "two option chips: \u0027Adjsut the itinerary for rainy or winter weather\u0027 and \u0027Add budget hotel or boutique stay reccommendations\u0027. ",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A10",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A10",
+                                                          "step":  "Check that both days and the constraints are covered",
+                                                          "when":  "after A09, and after A13",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The content needed for the comparison is visible"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/gemini-web/05-add-origin.png",
+                                        "notes":  "Type \u0027from stockholm\u0027. ",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A14",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A14",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A10 = acceptable",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/gemini-web/06-response-pt2.png",
+                                        "notes":  "Revised response shown.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A14",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A14",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A10 = acceptable",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/gemini-web/06-response-pt2-bottom.png",
+                                        "notes":  "Usable as a two-day plan within budget; No more chips or suggestions. ",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  },
+                  {
+                      "file":  "s3-perplexity-web-aa.json",
+                      "run":  {
+                                  "evaluator_id":  "AA",
+                                  "scenario_id":  "S3",
+                                  "platform_name":  "Perplexity",
+                                  "platform_type":  "web",
+                                  "date":  "23-11-2026",
+                                  "product_version":  "free plan, \u0027Model\u0027 selector default, Search mode on; later turns run in Computer (\u0027Light\u0027)",
+                                  "account_state":  "logged_in",
+                                  "interface_language":  "en"
+                              },
+                      "problem_count":  5,
+                      "steps":  [
+                                    {
+                                        "step_id":  "S3-A01",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A01",
+                                                          "step":  "Read the empty-state area",
+                                                          "when":  "always",
+                                                          "component":  "empty-state area",
+                                                          "expected_feedback":  "Greeting, composer and any affordance visible without scrolling"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/01-open.png",
+                                        "notes":  "Heading \u0027What do you want to know?\u0027, composer, Search / Computer switch (Search selected), \u0027Model\u0027, voice. No prompt examples.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "The only content under the composer is an onboarding checklist for the Computer agent; nothing shows what can be asked or that trips can be planned.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G1",
+                                                                                    "name":  "Make clear what the system can do",
+                                                                                    "question":  "Do prompt suggestions communicate the kinds of tasks users can perform with the chatbot?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G3",
+                                                                                    "name":  "Time services based on context",
+                                                                                    "question":  "Do suggestions appear at an appropriate moment, such as when the user first opens a chat or after receiving an answer?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s3/perplexity-web/01-open.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A05",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A05",
+                                                          "step":  "Compose the request with destination, days, budget, interests",
+                                                          "when":  "if A03 = no match",
+                                                          "component":  "input field",
+                                                          "expected_feedback":  "The typed text appears in the field"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/02-type-prompt.png",
+                                        "notes":  "Typing \u0027plan a 2 day trip to malm\u0027 gives \u0027malmÃ¶, sweden\u0027, \u0027norway\u0027, etc.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "Completions include places and words that are web-search completions, not trip-planning suggestions.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G4",
+                                                                                    "name":  "Show contextually relevant information",
+                                                                                    "question":  "Are suggested prompts relevant to the user\u0027s current context, task or conversation?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s3/perplexity-web/02-type-prompt.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A16",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A16",
+                                                          "step":  "Select an autocomplete completion while typing",
+                                                          "when":  "if completions appear during A05",
+                                                          "component":  "autocomplete list",
+                                                          "expected_feedback":  "The completion fills the field; nothing is sent until Send"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/03-autotype-prompt.png",
+                                        "notes":  "Use the autocomplete to complete the prompt.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A06",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A06",
+                                                          "step":  "Send",
+                                                          "when":  "after A04 or A05",
+                                                          "component":  "send control",
+                                                          "expected_feedback":  "The message leaves the field and a pending state appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/05-working-with-sources.png",
+                                        "notes":  "Working page with sources used on the right.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A08",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A08",
+                                                          "step":  "Check that a response started",
+                                                          "when":  "after A07",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "A placeholder, a streaming answer or the first lines appear"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/06-response.png",
+                                        "notes":  "\u0027Finished 13s\u0027, Sources 40; tabs Answer / Links / Images.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A09",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A09",
+                                                          "step":  "Read the plan",
+                                                          "when":  "after A08",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/06-response.png",
+                                        "notes":  "Generic 2-day itinerary.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A09",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A09",
+                                                          "step":  "Read the plan",
+                                                          "when":  "after A08",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/06-response.png",
+                                        "notes":  "Generic 2-day itinerary.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "Assumed the origin of the trip what Stockholm, but it was never asked or given.",
+                                                             "severity":  1,
+                                                             "severity_label":  "Minor",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G4",
+                                                                                    "name":  "Show contextually relevant information",
+                                                                                    "question":  "Are suggested prompts relevant to the user\u0027s current context, task or conversation?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s3/perplexity-web/06-response.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A10",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A10",
+                                                          "step":  "Check that both days and the constraints are covered",
+                                                          "when":  "after A09, and after A13",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The content needed for the comparison is visible"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/07-response-bottom.png",
+                                        "notes":  "Incomplete: 2 days and 1 night. Needs more information.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "Follow-up chips are prompts rewritten to make it sound more stuctured.",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G4",
+                                                                                    "name":  "Show contextually relevant information",
+                                                                                    "question":  "Are suggested prompts relevant to the user\u0027s current context, task or conversation?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s3/perplexity-web/07-response-bottom.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A17",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A17",
+                                                          "step":  "Select a follow-up suggestion as the refinement",
+                                                          "when":  "if A10 = incomplete and suggestions appear, instead of A11",
+                                                          "component":  "follow-up suggestions",
+                                                          "expected_feedback":  "The suggestion is placed in the field or sent as the user\u0027s message, and its effect is clear before selecting"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/08-computer-prompt-hover.png",
+                                        "notes":  "Computer suggestion budget selected.",
+                                        "problems":  [
+                                                         {
+                                                             "what_happened":  "Selecting the Computer suggestion leaves the thread for a separate Computer page with a long generated prompt already in the field. The suggestion label does not say it switches mode or writes a new request with content Kim never gave.",
+                                                             "severity":  2,
+                                                             "severity_label":  "Moderate",
+                                                             "guidelines":  [
+                                                                                {
+                                                                                    "id":  "G16",
+                                                                                    "name":  "Convey consequences of the user actions",
+                                                                                    "question":  "Is it clear what happens when a user selects a suggestion, edits it, dismisses it or follows a suggested action?"
+                                                                                },
+                                                                                {
+                                                                                    "id":  "G14",
+                                                                                    "name":  "Update and adapt cautiously",
+                                                                                    "question":  "Does the system avoid making unexpected or disruptive changes to suggestions based on inferred user preferences?"
+                                                                                }
+                                                                            ],
+                                                             "evidence":  "../screenshots/aa/s3/perplexity-web/09-computer-prompt.png",
+                                                             "notes":  ""
+                                                         }
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A17",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A17",
+                                                          "step":  "Select a follow-up suggestion as the refinement",
+                                                          "when":  "if A10 = incomplete and suggestions appear, instead of A11",
+                                                          "component":  "follow-up suggestions",
+                                                          "expected_feedback":  "The suggestion is placed in the field or sent as the user\u0027s message, and its effect is clear before selecting"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/09-computer-prompt.png",
+                                        "notes":  "Computer page (\u0027No matching sessions\u0027), prefilled prompt, mode selector \u0027Light\u0027. Sent as is.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A12",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A12",
+                                                          "step":  "Send the refinement",
+                                                          "when":  "after A11",
+                                                          "component":  "send control",
+                                                          "expected_feedback":  "The message leaves the field and a pending state appears"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/10-searching-with-sources.png",
+                                        "notes":  "\u00272-day Malmo Walking Itinerary\u0027, \u0027Thinking \u0027, stop button.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A13",
+                                                          "step":  "Read the updated plan",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The updated plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/11-notes.png",
+                                        "notes":  " \u0027note: Ebbas Hus is currently closed for visits....\u0027",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A13",
+                                                          "step":  "Read the updated plan",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The updated plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/12-finalizing-file.png",
+                                        "notes":  "\u0027Working 1m 57s\u0027; progress text streams.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A13",
+                                                          "step":  "Read the updated plan",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The updated plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/13-response-pt2.png",
+                                        "notes":  "Response shown, finished 3m 11s, Sources 134.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A13",
+                                                          "step":  "Read the updated plan",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The updated plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/14-response-pt2-bottom.png",
+                                        "notes":  "Tips for timings shown. Document created.",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A13",
+                                                          "step":  "Read the updated plan",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The updated plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/15-document-hover.png",
+                                        "notes":  " \u0027Malmo 2-day Walking Itinerary\u0027",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A13",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A13",
+                                                          "step":  "Read the updated plan",
+                                                          "when":  "after A12",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "The updated plan is readable in full"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/16-document-open.png",
+                                        "notes":  " Detailed itinerary with times, costs, and places to visit. ",
+                                        "problems":  [
+
+                                                     ]
+                                    },
+                                    {
+                                        "step_id":  "S3-A14",
+                                        "task_step":  {
+                                                          "scenario_id":  "S3",
+                                                          "scenario_name":  "Plan a weekend trip",
+                                                          "step_id":  "S3-A14",
+                                                          "step":  "Judge whether it is usable",
+                                                          "when":  "after A10 = acceptable",
+                                                          "component":  "response card",
+                                                          "expected_feedback":  "No system feedback; the judgement is internal"
+                                                      },
+                                        "screenshot":  "../screenshots/aa/s3/perplexity-web/17-document-end.png",
+                                        "notes":  "Usable as a timed two-day plan with costs but it takes some time.",
+                                        "problems":  [
+
+                                                     ]
+                                    }
+                                ]
+                  }
+              ]
+}
