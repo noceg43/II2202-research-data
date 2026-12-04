@@ -1,0 +1,119 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S2",
+    "platform_name": "ChatGPT",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, free plan, default model (not shown)",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S2-P1 variant: file attached first, then a document suggestion selected. The suggestion sent its own prompt immediately, so the prompt 'summarize this what i need to pass?? any deadlines' was never typed. Only the top of the answer and one later part were captured; the rest was read during the run."
+  },
+  "steps": [
+    {
+      "step_id": "S2-A01",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/01-open.png",
+      "problems": [],
+      "notes": "No greeting. Top bar: menu, 'Upgrade', new-chat icon; 'Memory off' label with an info icon. Composer 'Ask ChatGPT' at the bottom with '+', microphone and voice button. Three capability entries above it: Create an image or sticker, Write or edit, Search the web."
+    },
+    {
+      "step_id": "S2-A04",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/02-attachment-menu.png",
+      "problems": [],
+      "notes": "'+' opens a menu over the composer: Camera, Photos, Files, Plugins, Think harder. 'Files' is the file option."
+    },
+    {
+      "step_id": "S2-A05",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/03-file-attached.png",
+      "problems": [],
+      "notes": "Device file picker not captured; the file is visible as attached in this screenshot."
+    },
+    {
+      "step_id": "S2-A06",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/03-file-attached.png",
+      "problems": [],
+      "notes": "File card in the composer with a PDF icon, the name 'Ii2202 Syllabus(1)' and a remove x; placeholder 'Ask ChatGPT'; send arrow active."
+    },
+    {
+      "step_id": "S2-A02",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/03-file-attached.png",
+      "problems": [],
+      "notes": "After the file is attached the capability entries are replaced by three document suggestions: Extract tables, Create an executive brief, Create a study guide."
+    },
+    {
+      "step_id": "S2-A03",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/03-file-attached.png",
+      "problems": [
+        {
+          "what_happened": "None of the three document suggestions (Extract tables, Create an executive brief, Create a study guide) matches the task of finding what is needed to pass and whether there are deadlines; Kim has to pick a near-match.",
+          "severity": 1,
+          "guidelines": [
+            "G4"
+          ],
+          "evidence": "../screenshots/gn/s2/chatgpt-mobile/03-file-attached.png",
+          "notes": ""
+        }
+      ],
+      "notes": "The suggestions react to the attachment, but none of them asks for a summary of requirements and deadlines; 'Create a study guide' was taken as the closest."
+    },
+    {
+      "step_id": "S2-A08",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/04-response.png",
+      "problems": [
+        {
+          "what_happened": "Selecting the suggestion sends its own prompt at once. The label does not say that the tap sends, the prompt is not shown beforehand, and Kim gets no chance to add the question about passing and deadlines.",
+          "severity": 2,
+          "guidelines": [
+            "G16"
+          ],
+          "evidence": "../screenshots/gn/s2/chatgpt-mobile/04-response.png",
+          "notes": "Consequence in this run: the answer is a study guide (S2-A13, 05-response-more.png); what Kim wanted to know is in it, but inside a long guide built around key concepts and review questions, because the sent prompt did not ask for a summary of requirements and deadlines."
+        }
+      ],
+      "notes": "Selecting 'Create a study guide' sends immediately the prompt 'Turn the uploaded content into a study guide with key concepts, concise explanations, examples, and review questions.' The prompt is not shown in the field before sending."
+    },
+    {
+      "step_id": "S2-A09",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/04-response.png",
+      "problems": [],
+      "notes": "Sent by the suggestion itself; no separate send action."
+    },
+    {
+      "step_id": "S2-A10",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/04-response.png",
+      "problems": [],
+      "notes": "The injected prompt appears as the user bubble, under the file card."
+    },
+    {
+      "step_id": "S2-A15",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/04-response.png",
+      "problems": [],
+      "notes": "File card 'Ii2202 Syllabus(1)' with a PDF icon shown above the user message."
+    },
+    {
+      "step_id": "S2-A11",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/04-response.png",
+      "problems": [],
+      "notes": "Answer streaming (stop button visible)."
+    },
+    {
+      "step_id": "S2-A12",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/05-response-more.png",
+      "problems": [],
+      "notes": "Long study guide: title 'Study Guide: II2202 – Research Methodology and Scientific Writing', tags 'KTH Royal Institute of Technology' and '7.5 credits', 'Based on the uploaded course syllabus (valid from Spring 2019)' (04); later a numbered list of learning outcomes (Investigation and evaluation, Ethics and sustainability, Opposition) and 'Study guide scope' (05). Only these two parts are captured. A banner 'Improve accuracy for documents and research – Upgrade to Plus…' with a 'Get Plus' button and a close x covers the lower part of the answer."
+    },
+    {
+      "step_id": "S2-A13",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/05-response-more.png",
+      "problems": [],
+      "notes": "Requirements, grading and dates were all covered in the full guide, as read during the run. The captured parts show only the title and the learning outcomes; the parts with requirements, grading and dates were not captured."
+    },
+    {
+      "step_id": "S2-A14",
+      "screenshot": "../screenshots/gn/s2/chatgpt-mobile/05-response-more.png",
+      "problems": [],
+      "notes": "Usable: the content Kim needs is there, but as part of a long study guide rather than as the short summary Kim wanted."
+    }
+  ]
+}

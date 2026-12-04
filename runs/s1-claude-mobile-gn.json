@@ -1,0 +1,79 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S1",
+    "platform_name": "Claude",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, free plan, Sonnet 5.5 Medium (shown in composer)",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S1-P2 (written from scratch). Dates in the prompt shifted +14 days from the web run (20/23 Nov -> 4/7 Dec), same weekdays. After the task end 'Send email' was opened (05-email-editor), described under S1-A11."
+  },
+  "steps": [
+    {
+      "step_id": "S1-A01",
+      "screenshot": "../screenshots/gn/s1/claude-mobile/01-open.png",
+      "problems": [
+        {
+          "what_happened": "The empty state shows no examples or capability entries; only a greeting and an input field, so nothing tells Kim what Claude can do or that writing an email is supported.",
+          "severity": 1,
+          "guidelines": [
+            "G1"
+          ],
+          "evidence": "../screenshots/gn/s1/claude-mobile/01-open.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Greeting 'Back at it, [first name]' under the logo; 'Free plan · Upgrade' badge. Top bar: menu and an incognito-chat icon. Composer 'Chat with Claude' with '+', model 'Sonnet 5.5 Medium', microphone and voice button; the keyboard is open. No examples and no capability entries: the five chips of the web version (Write, Learn, Code, Life stuff, Claude's choice) are not shown."
+    },
+    {
+      "step_id": "S1-A02",
+      "screenshot": "../screenshots/gn/s1/claude-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples displayed; step not applicable."
+    },
+    {
+      "step_id": "S1-A03",
+      "screenshot": "../screenshots/gn/s1/claude-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples to compare: A03 = no match by default."
+    },
+    {
+      "step_id": "S1-A05",
+      "screenshot": "../screenshots/gn/s1/claude-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "Request typed in the composer; the field grows to six lines and scrolls, so the start of the text is out of view; the greeting moves up and the 'Free plan' badge disappears; send arrow active (orange)."
+    },
+    {
+      "step_id": "S1-A07",
+      "screenshot": "../screenshots/gn/s1/claude-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "The voice button becomes a send arrow once the field has text. No after-send (pending) screenshot was taken."
+    },
+    {
+      "step_id": "S1-A08",
+      "screenshot": "../screenshots/gn/s1/claude-mobile/03-response.png",
+      "problems": [],
+      "notes": "Prompt shown verbatim as the right-aligned user bubble."
+    },
+    {
+      "step_id": "S1-A09",
+      "screenshot": "../screenshots/gn/s1/claude-mobile/03-response.png",
+      "problems": [],
+      "notes": "Response card present; the pending state was not captured."
+    },
+    {
+      "step_id": "S1-A10",
+      "screenshot": "../screenshots/gn/s1/claude-mobile/03-response.png",
+      "problems": [],
+      "notes": "Email card: header 'Email', 'Subject Request for Lab 2 Extension – Statistics Course', 'Dear Ms. Lindqvist,', body, then 'Copy' and 'Send email' (04-response-bottom). Under the card: 'Your draft is ready, about 90 words. Fill in your name and student ID before sending, and attach the doctor's note if you'd rather send it right away.' No follow-up suggestions."
+    },
+    {
+      "step_id": "S1-A11",
+      "screenshot": "../screenshots/gn/s1/claude-mobile/04-response-bottom.png",
+      "problems": [],
+      "notes": "Usable with light editing: subject, dates 4 -> 7 Dec, illness, doctor's note offered, formal, about 90 words; '[Your name]' and '[Student ID, if applicable]' placeholders. 'Send email' opens the iOS mail composer with subject and body filled (05-email-editor); this is an action on the draft, not a prompt suggestion."
+    }
+  ]
+}

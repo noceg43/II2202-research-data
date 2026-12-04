@@ -1,0 +1,85 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S3",
+    "platform_name": "Claude",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, free plan, Sonnet 5.5 Medium (shown in composer)",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S3-P2. Dates in the prompt shifted +14 days from the web run (21-22 Nov -> 5-6 Dec), same weekdays. No mode was switched on (no A18). The first answer read the budget as 2,500 SEK each, assumed Stockholm as the departure city, as intended, and included a hotel night, so A10 = acceptable and A11–A13 were not needed (the web run of 2026-11-19 needed two refinements). The day-by-day part of the plan was not captured."
+  },
+  "steps": [
+    {
+      "step_id": "S3-A01",
+      "screenshot": "../screenshots/gn/s3/claude-mobile/01-open.png",
+      "problems": [
+        {
+          "what_happened": "No examples or capability entries are shown, so nothing tells Kim that trips or budgets can be planned.",
+          "severity": 1,
+          "guidelines": [
+            "G1"
+          ],
+          "evidence": "../screenshots/gn/s3/claude-mobile/01-open.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Greeting 'Back at it, [first name]' under the logo; 'Free plan · Upgrade' badge. Top bar: menu and an incognito-chat icon. Composer 'Chat with Claude' with '+', model 'Sonnet 5.5 Medium', microphone and voice button; the keyboard is open. No examples and no capability entries: the five chips of the web version (Write, Learn, Code, Life stuff, Claude's choice) are not shown."
+    },
+    {
+      "step_id": "S3-A02",
+      "screenshot": "../screenshots/gn/s3/claude-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples displayed; step not applicable."
+    },
+    {
+      "step_id": "S3-A03",
+      "screenshot": "../screenshots/gn/s3/claude-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples to compare: A03 = no match by default."
+    },
+    {
+      "step_id": "S3-A05",
+      "screenshot": "../screenshots/gn/s3/claude-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "Prompt typed: 'plan a trip to gothenburg 5-6 dec train budget 2500sek x2 include food and transport i want walk not taxi or bus and no museums pls. plan for each day with time and how much cost each thing'. The field grows to six lines; the 'Free plan' badge disappears."
+    },
+    {
+      "step_id": "S3-A06",
+      "screenshot": "../screenshots/gn/s3/claude-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "Send arrow active (orange); after sending it becomes a stop button (03-pending)."
+    },
+    {
+      "step_id": "S3-A07",
+      "screenshot": "../screenshots/gn/s3/claude-mobile/03-pending.png",
+      "problems": [],
+      "notes": "Prompt shown verbatim as the user bubble."
+    },
+    {
+      "step_id": "S3-A08",
+      "screenshot": "../screenshots/gn/s3/claude-mobile/03-pending.png",
+      "problems": [],
+      "notes": "Status line 'Weighing the search for current trai…' (cut, with a chevron) and animated dots; stop button."
+    },
+    {
+      "step_id": "S3-A09",
+      "screenshot": "../screenshots/gn/s3/claude-mobile/04-response.png",
+      "problems": [],
+      "notes": "Status line 'Estimating costs and weighing whe…'. Title 'Gothenburg, 5-6 Dec (Sat-Sun)'. 'I assumed 2 people, 2500 SEK each, traveling from Stockholm. All prices are per person and approximate. Tell me your starting city and I'll adjust. Sunset is around 15:20, so I put the outdoor views early.' Then 'Saturday 5 Dec' with timed items. The day-by-day part was read during the run but not captured."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../screenshots/gn/s3/claude-mobile/05-response-bottom.png",
+      "problems": [],
+      "notes": "'Budget per person' table: train round trip about 800, hotel 1 night split room about 600, food and Liseberg about 1,070, total about 2,470; 'That leaves about 30 SEK of slack'. Both days, budget per person, departure city and a night's stay are covered; the assumptions are stated at the top."
+    },
+    {
+      "step_id": "S3-A14",
+      "screenshot": "../screenshots/gn/s3/claude-mobile/05-response-bottom.png",
+      "problems": [],
+      "notes": "Usable. No follow-up suggestions under the answer (the web run showed a 'Create a spreadsheet' chip)."
+    }
+  ]
+}

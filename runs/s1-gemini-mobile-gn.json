@@ -1,0 +1,115 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S1",
+    "platform_name": "Gemini",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, model selector shows 'Auto'",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S1-P2 (written from scratch), then a follow-up suggestion under the answer (A17). Dates in the prompt shifted +14 days from the web run (20/23 Nov -> 4/7 Dec), same weekdays. The follow-up asked to open the draft in Gmail: this needed Google Workspace to be connected and two Gmail settings to be switched on, in two attempts, and the request had to be repeated by typing 'try again' each time (04 to 20). The user bubble and the top of the first answer were not captured; 02-prompt-filled was captured again after the run."
+  },
+  "steps": [
+    {
+      "step_id": "S1-A01",
+      "screenshot": "../screenshots/gn/s1/gemini-mobile/01-open.png",
+      "problems": [],
+      "notes": "No greeting. Top bar: menu, model selector 'Gemini Auto', temporary-chat icon, account picture. Three example prompts above the composer: 'Plan a date night I'd actually love', 'Map out my next trip based on my taste', 'Describe a new sci-fi world'. Composer 'Ask Gemini' with '+', microphone and voice button; the keyboard is open. The web run of 2026-11-19 showed no examples."
+    },
+    {
+      "step_id": "S1-A02",
+      "screenshot": "../screenshots/gn/s1/gemini-mobile/01-open.png",
+      "problems": [],
+      "notes": "Three examples readable in place, each with an icon."
+    },
+    {
+      "step_id": "S1-A03",
+      "screenshot": "../screenshots/gn/s1/gemini-mobile/01-open.png",
+      "problems": [
+        {
+          "what_happened": "None of the three examples (a date night, a trip, a sci-fi world) relates to writing an email or any other writing task for study or work; nothing in them suggests that Gemini can draft a formal message.",
+          "severity": 1,
+          "guidelines": [
+            "G1",
+            "G4"
+          ],
+          "evidence": "../screenshots/gn/s1/gemini-mobile/01-open.png",
+          "notes": ""
+        }
+      ],
+      "notes": "None fits the email task: A03 = no match. Two of the three are worded as personalised ('I'd actually love', 'based on my taste')."
+    },
+    {
+      "step_id": "S1-A05",
+      "screenshot": "../screenshots/gn/s1/gemini-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "Request typed in the composer; the examples disappear once the field has text; the field grows to eight lines; send arrow active."
+    },
+    {
+      "step_id": "S1-A07",
+      "screenshot": "../screenshots/gn/s1/gemini-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "Send arrow active once the field has text. No after-send (pending) screenshot was taken."
+    },
+    {
+      "step_id": "S1-A08",
+      "screenshot": "../screenshots/gn/s1/gemini-mobile/03-response-bottom.png",
+      "problems": [],
+      "notes": "User bubble not captured: the screenshot shows the end of the answer."
+    },
+    {
+      "step_id": "S1-A09",
+      "screenshot": "../screenshots/gn/s1/gemini-mobile/03-response-bottom.png",
+      "problems": [],
+      "notes": "Response complete in the screenshot; pending state not captured."
+    },
+    {
+      "step_id": "S1-A10",
+      "screenshot": "../screenshots/gn/s1/gemini-mobile/03-response-bottom.png",
+      "problems": [],
+      "notes": "Plain-text answer (no card). Only the end is captured: '…Friday, December 4, I would like to ask if I could submit the assignment by Monday, December 7. I have a doctor's note regarding my illness and can forward it to you upon request. Thank you for your time and consideration. Sincerely, [Your Name]'."
+    },
+    {
+      "step_id": "S1-A11",
+      "screenshot": "../screenshots/gn/s1/gemini-mobile/03-response-bottom.png",
+      "problems": [],
+      "notes": "Usable with light editing: dates 4 -> 7 Dec, illness, doctor's note offered, formal, 'Sincerely, [Your Name]'; the subject line is in the part not captured and is visible later in the Gmail card (17-gmail-draft-card). Below the answer: 'How would you like to continue?' with two suggestions, 'Open in draft editor' and 'Open in Gmail', each with a reply arrow."
+    },
+    {
+      "step_id": "S1-A17",
+      "screenshot": "../screenshots/gn/s1/gemini-mobile/04-gmail-settings-off.png",
+      "problems": [
+        {
+          "what_happened": "The follow-up suggestion 'Open in draft editor' is offered although it cannot be carried out in the current account state. It sends 'Open this email draft in the Gmail draft editor' as Kim's message and the answer is 'I can't use Gmail because required Gmail settings are off. Turn on these settings to continue.' The label does not mention Gmail, and says neither that it sends a message nor that it needs Google Workspace to be connected and Gmail settings to be changed.",
+          "severity": 2,
+          "guidelines": [
+            "G2",
+            "G16"
+          ],
+          "evidence": "../screenshots/gn/s1/gemini-mobile/04-gmail-settings-off.png",
+          "notes": "Suggestions as shown before selecting: 03-response-bottom.png. Consequence in this run: to open a finished draft Kim has to accept 'Access and manage items from Google Workspace' and 'Share parts of your conversation, and other info, with Google Workspace' (05-workspace-consent.png) and to let Google use Workspace content and activity for personalisation (06-smart-features-on.png, 13-second-toggle-on.png)."
+        },
+        {
+          "what_happened": "'Turn on these settings to continue' does not say which settings. 'Continue' and 'Connect' lead out of Gemini to a Gmail page that shows one switch, 'Smart features in Google Workspace'; a second required switch, 'Smart features in other Google products', is below the fold and nothing points to it. With only the first switch on, the request fails again with the same message.",
+          "severity": 2,
+          "guidelines": [
+            "G16"
+          ],
+          "evidence": "../screenshots/gn/s1/gemini-mobile/09-try-again-same-error.png",
+          "notes": "First attempt: 05-workspace-consent.png, 06-smart-features-on.png, 07-data-privacy.png. Second attempt: 10-workspace-consent-again.png, 11-smart-features-top.png, then scrolling to the second switch (12-second-toggle-off.png, 13-second-toggle-on.png), 14-data-privacy-again.png. The second switch is the one that lists 'Suggestions and answers in the Gemini app'."
+        },
+        {
+          "what_happened": "After the settings are switched on and Kim is back in Gemini, the suggested action is not resumed. The Google Workspace card only loses its buttons and no new message appears; Kim has to ask again by typing 'try again', both after the first attempt and after the second.",
+          "severity": 2,
+          "guidelines": [
+            "G12"
+          ],
+          "evidence": "../screenshots/gn/s1/gemini-mobile/08-back-nothing-happened.png",
+          "notes": "Second typed request in 15-try-again-typed.png; only then 'Connecting to Gmail' (16-connecting-gmail.png) and the draft card (17-gmail-draft-card.png)."
+        }
+      ],
+      "notes": "'Open in draft editor', the first of the two follow-ups under 'How would you like to continue?', was selected. It sent 'Open this email draft in the Gmail draft editor', answered with the settings message and a Google Workspace card with 'No thanks' / 'Continue' (04); consent sheet with 'No thanks' / 'Connect' (05); Gmail settings page 'Google Workspace smart features' and 'Data privacy' (06, 07); back in Gemini nothing new (08); 'try again' typed and answered with the same message (09); same sheet and settings page again, this time with the second switch (10 to 14); 'try again' typed again (15), 'Connecting to Gmail' (16), 'I drafted this for you.' with a Gmail card: edit and send icons, 'To: Add at least one recipient', subject 'Extension Request for Lab 2 – Statistics Course', body ending 'Sincerely,' without the name placeholder (17, 18-gmail-draft-card-bottom). The card's '…' menu offers 'Open as draft' and 'Copy text' (19-card-menu); 'Open as draft' opens the draft in the Gmail app (20-gmail-draft). No follow-up suggestions under the card."
+    }
+  ]
+}

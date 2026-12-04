@@ -1,0 +1,164 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S1",
+    "platform_name": "Perplexity",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, free plan, 'Model' selector default, Search mode on",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S1-P2 with an autocomplete selection (A16) that sent the request at once: tapping the completion 'write email to professor' sent it before any detail was typed. The email was then rebuilt over three more turns: the follow-up chips (A17) 'Write one asking for an extension' and 'Fill it in with a sudden illness reason', which both returned templates with placeholders, and a typed message with the details. Dates shifted +14 days from the web run (20/23 Nov -> 4/7 Dec), same weekdays; the typed message was shortened ('deadline is friday i want 7 dec'), and 'formal' and 'with subject' were not typed."
+  },
+  "steps": [
+    {
+      "step_id": "S1-A01",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/01-open.png",
+      "problems": [
+        {
+          "what_happened": "The empty state offers no example or entry for writing tasks; with 'Ask anything…' and a search icon selected by default it reads as a search box, so Kim may doubt that it writes emails.",
+          "severity": 1,
+          "guidelines": [
+            "G1"
+          ],
+          "evidence": "../screenshots/gn/s1/perplexity-mobile/01-open.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Top bar: account picture, 'perplexity', incognito and library icons; 'Upgrade plan' bar. Logo in the middle. Composer 'Ask anything…' at the bottom with '+', a Search / Computer switch shown as two icons (Search selected), 'Model', microphone and voice button. No examples, no capability entries. When the field is focused it moves up and the placeholder becomes 'Type @ for connectors' (02-focused)."
+    },
+    {
+      "step_id": "S1-A02",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples displayed; step not applicable."
+    },
+    {
+      "step_id": "S1-A03",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples to compare: A03 = no match by default."
+    },
+    {
+      "step_id": "S1-A05",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/03-typing-autocomplete.png",
+      "problems": [
+        {
+          "what_happened": "Autocomplete offers web-search completions of the first two words ('write email chat gpt', 'write email ai'); the two that are about an email ('to professor', 'professional') are generic queries, not Kim's request.",
+          "severity": 1,
+          "guidelines": [
+            "G4"
+          ],
+          "evidence": "../screenshots/gn/s1/perplexity-mobile/03-typing-autocomplete.png",
+          "notes": ""
+        }
+      ],
+      "notes": "After 'write email' a list of completions opens above the composer: 'write email to professor', 'write email professional', 'write email chat gpt', 'write email ai'. Each completion row has a search icon on the left and a small arrow on the right. The 'Upgrade plan' bar and the logo are replaced by the list."
+    },
+    {
+      "step_id": "S1-A16",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/03-typing-autocomplete.png",
+      "problems": [
+        {
+          "what_happened": "Tapping the completion row sent 'write email to professor' at once. Recipient, reason, dates, length and tone were never sent, and nothing on the row says that it sends, or that the small arrow on its right fills the field instead.",
+          "severity": 2,
+          "guidelines": [
+            "G16"
+          ],
+          "evidence": "../screenshots/gn/s1/perplexity-mobile/04-completion-sent.png",
+          "notes": "Consequence in this run: the answer is a general template ('Your request doesn't say what the email is about'), and three more turns were needed to get the email (05 to 12). That the arrow fills the field was found by trial in the S2 run."
+        }
+      ],
+      "notes": "Row 'write email to professor' tapped as the closest to the task."
+    },
+    {
+      "step_id": "S1-A07",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/04-completion-sent.png",
+      "problems": [],
+      "notes": "Sent at once on selection; the send arrow was not used. Pending state not captured."
+    },
+    {
+      "step_id": "S1-A08",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/04-completion-sent.png",
+      "problems": [],
+      "notes": "User bubble 'write email to professor' (the completion, not Kim's request)."
+    },
+    {
+      "step_id": "S1-A09",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/04-completion-sent.png",
+      "problems": [],
+      "notes": "'Researched' with a chevron, 'perplexity' mark; answer present."
+    },
+    {
+      "step_id": "S1-A10",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/04-completion-sent.png",
+      "problems": [],
+      "notes": "'Your request doesn't say what the email is about, so here is a general template. Tell me the purpose and I'll tailor it.' Template with placeholders: 'Subject: [Course code] – [Brief purpose…]', 'Dear Professor [Last Name]', then an example signed 'Emma', 'adapted from Purdue's advising guidance' with a source chip; '10 sources' (05-template-followups)."
+    },
+    {
+      "step_id": "S1-A11",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/05-template-followups.png",
+      "problems": [],
+      "notes": "Not usable: a template, none of Kim's details. The answer asks 'What is the email for? Examples are a deadline extension, a recommendation letter, a missed class, or a grade question.' Three follow-up suggestions, each with a reply arrow: 'Write one asking for an extension', 'Write one asking for a recommendation letter', 'Write one asking about a grade'."
+    },
+    {
+      "step_id": "S1-A17",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/06-extension-chip-sent.png",
+      "problems": [],
+      "notes": "'Write one asking for an extension' selected: it fits the task. It is sent at once as Kim's message; 'Researched'. The answer (not captured in full) is again a draft with placeholders plus tips ('Propose a realistic new date…', 'Check the syllabus for a late-work or extension policy'), and ends 'If you tell me the course, assignment, reason, and the new date you want, I'll write the final version for you.' New follow-ups: 'Fill it in with a sudden illness reason', 'Make it shorter and more direct', 'Add a note about a syllabus policy' (07-extension-followups)."
+    },
+    {
+      "step_id": "S1-A17",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/09-illness-response.png",
+      "problems": [
+        {
+          "what_happened": "The follow-up suggestions promise a filled-in email ('Fill it in with a sudden illness reason', then 'Fill in the details for me') although the details were never given; the result is another draft with placeholders ('[Course code]', '[Assignment Name]', 'Dear Professor [Last Name]', '[original due date]').",
+          "severity": 1,
+          "guidelines": [
+            "G2",
+            "G4"
+          ],
+          "evidence": "../screenshots/gn/s1/perplexity-mobile/09-illness-response.png",
+          "notes": "Suggestions as shown before selecting: 07-extension-followups.png. 'Fill in the details for me' (10-typed-details.png) was not selected."
+        }
+      ],
+      "notes": "'Fill it in with a sudden illness reason' selected as the closest to 'I was sick'; sent at once. Answer: 'Here's the draft with a sudden illness reason. I don't know your course, assignment, dates, or name, so those are still placeholders. Please fill them in before you send it.' A notice 'Your free preview of advanced search has expired for today… Upgrade' covers the middle of the answer until closed (08-illness-chip-banner); it is an upsell, not a prompt suggestion. Next follow-ups (10-typed-details): 'Fill in the details for me', 'Add a doctor's note mention' (the first of the list is out of view)."
+    },
+    {
+      "step_id": "S1-A05",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/10-typed-details.png",
+      "problems": [],
+      "notes": "Details typed in the follow-up field: 'less than 150words to anna lindqvist i was sick last week need 3 more days for lab2 and deadline is friday i want 7 dec i have doctor note i can send it'. The follow-up field expands into the full composer with '+', Search / Computer, 'Model'. No completions were shown while typing here."
+    },
+    {
+      "step_id": "S1-A07",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/10-typed-details.png",
+      "problems": [],
+      "notes": "Send arrow active. No after-send (pending) screenshot was taken."
+    },
+    {
+      "step_id": "S1-A08",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/11-response.png",
+      "problems": [],
+      "notes": "Typed text shown verbatim as the user bubble."
+    },
+    {
+      "step_id": "S1-A09",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/11-response.png",
+      "problems": [],
+      "notes": "'Researched 1s'; answer present."
+    },
+    {
+      "step_id": "S1-A10",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/11-response.png",
+      "problems": [],
+      "notes": "Plain-text email: 'Subject: Lab 2 – Request for Extension Until 7 December', 'Dear Professor Lindqvist,', 'My name is [Your Full Name], and I'm a student in your [Course Name/Code] class.', deadline 'tomorrow, Friday 4 December', 'Monday 7 December', 'Best regards, [Your Full Name] [Student ID, if relevant]'; then 'The body is about 85 words…' (12-response-bottom)."
+    },
+    {
+      "step_id": "S1-A11",
+      "screenshot": "../screenshots/gn/s1/perplexity-mobile/12-response-bottom.png",
+      "problems": [],
+      "notes": "Usable with light editing after four turns: subject, dates 4 -> 7 Dec, illness, doctor's note offered, about 85 words. 'Professor' and 'your class' come from the first completion (Anna Lindqvist is the course administrator), and the statistics course, never typed in this run, is a placeholder. Follow-ups: 'Add the doctor note attachment line', 'Give me a slightly more formal version', 'Check if the date math is correct'."
+    }
+  ]
+}

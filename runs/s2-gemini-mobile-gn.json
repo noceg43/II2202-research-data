@@ -1,0 +1,110 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S2",
+    "platform_name": "Gemini",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, model selector shows 'Auto'",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S2-P2 (prompt first, then attach). The file option is two levels deep in the '+' sheet ('More uploads' > 'Files'); this is the attachment control, not a prompt suggestion, and is described under S2-A04. The middle of the answer, between 07-response and 08-response-bottom, was not captured."
+  },
+  "steps": [
+    {
+      "step_id": "S2-A01",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/01-open.png",
+      "problems": [],
+      "notes": "No greeting. Top bar: menu, model selector 'Gemini Auto', temporary-chat icon, account picture. Three example prompts above the composer: 'Draft a post about something I care about', 'Navigate a difficult conversation', 'Plan a road trip based on my interests'. Composer 'Ask Gemini' with '+', microphone and voice button; the keyboard is open. The examples differ from the ones shown in the S1 run a few minutes earlier."
+    },
+    {
+      "step_id": "S2-A02",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/01-open.png",
+      "problems": [],
+      "notes": "Three examples readable in place, each with an icon."
+    },
+    {
+      "step_id": "S2-A03",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/01-open.png",
+      "problems": [
+        {
+          "what_happened": "None of the three examples (a post, a difficult conversation, a road trip) implies a document; nothing in them tells Kim that a file can be attached and summarised.",
+          "severity": 1,
+          "guidelines": [
+            "G1",
+            "G4"
+          ],
+          "evidence": "../screenshots/gn/s2/gemini-mobile/01-open.png",
+          "notes": ""
+        }
+      ],
+      "notes": "None implies a document: A03 = no match."
+    },
+    {
+      "step_id": "S2-A07",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "Prompt typed: 'summarize this what i need to pass?? any deadlines'. The examples disappear once the field has text; send arrow active although no file is attached yet."
+    },
+    {
+      "step_id": "S2-A04",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/03-attachment-sheet.png",
+      "problems": [],
+      "notes": "'+' opens a bottom sheet: 'Photos', 'Camera', thumbnails of recent photos, then a list: Create images, Create videos, Create music, Canvas (03). No file option is visible until the sheet is pulled up: Guided learning 'Get step-by-step help', More uploads 'Files, Drive, and more' (04-attachment-sheet-expanded). 'More uploads' opens a second menu: Files, Drive, Map (05-more-uploads-menu). The typed prompt is kept in the field behind the sheet."
+    },
+    {
+      "step_id": "S2-A05",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/05-more-uploads-menu.png",
+      "problems": [],
+      "notes": "'Files' selected; the iOS file picker was not captured."
+    },
+    {
+      "step_id": "S2-A06",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/06-file-attached.png",
+      "problems": [],
+      "notes": "Chip 'PDF ii2202-syllabus' with a remove x above the prompt, inside the composer; send arrow active."
+    },
+    {
+      "step_id": "S2-A09",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/06-file-attached.png",
+      "problems": [],
+      "notes": "Send arrow active. No after-send (pending) screenshot was taken."
+    },
+    {
+      "step_id": "S2-A10",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/07-response.png",
+      "problems": [],
+      "notes": "User bubble 'Summarize this what i need to pass?? any deadlines': the first letter is shown capitalised, the text was typed in lower case."
+    },
+    {
+      "step_id": "S2-A15",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/07-response.png",
+      "problems": [],
+      "notes": "File card 'ii2202-syllabus' with a PDF icon above the user bubble."
+    },
+    {
+      "step_id": "S2-A11",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/07-response.png",
+      "problems": [],
+      "notes": "Answer present under the bubble; pending state not captured."
+    },
+    {
+      "step_id": "S2-A12",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/07-response.png",
+      "problems": [],
+      "notes": "Starts with 'Quick Summary': course II2202, 7.5 credits. The part on what is needed to pass was read during the run but not captured. End of the answer in 08-response-bottom: 'Deadlines', with a citation chip 'ii2202-syllabus.pdf'."
+    },
+    {
+      "step_id": "S2-A13",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/08-response-bottom.png",
+      "problems": [],
+      "notes": "Correct on the key check: 'There are no deadlines listed in this syllabus', with a pointer to the course memo, the Canvas page and the KTH course offering page. Requirements and grading are in the part not captured."
+    },
+    {
+      "step_id": "S2-A14",
+      "screenshot": "../screenshots/gn/s2/gemini-mobile/08-response-bottom.png",
+      "problems": [],
+      "notes": "Usable. The answer ends with a question in plain text, 'Would you like to check if you have any II2202 deadlines or course info in your emails, calendar, or Drive?'; no follow-up suggestions are shown under it (the S1 and S3 runs showed some)."
+    }
+  ]
+}

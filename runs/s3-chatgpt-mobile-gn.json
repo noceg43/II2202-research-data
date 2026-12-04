@@ -1,0 +1,86 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S3",
+    "platform_name": "ChatGPT",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, free plan, default model (not shown)",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S3-P2. Dates in the prompt shifted +14 days from the web run (21-22 Nov -> 5-6 Dec), same weekdays. No mode was switched on (no A18): on mobile 'Think harder' sits inside the '+' menu, not in the composer. The first answer took Stockholm as the departure city, as intended, and its summary covers both days and the constraints, so A10 = acceptable and A11–A13 were not needed. The answer ends with a question about the budget, which was not answered in this run."
+  },
+  "steps": [
+    {
+      "step_id": "S3-A01",
+      "screenshot": "../screenshots/gn/s3/chatgpt-mobile/01-open.png",
+      "problems": [],
+      "notes": "No greeting. Top bar: menu, 'Upgrade', new-chat icon; 'Memory off' label with an info icon. Composer 'Ask ChatGPT' with '+', microphone and voice button; the keyboard is open. Entries above the composer: 'Create an image or sticker', 'Write or edit', 'Search the web'."
+    },
+    {
+      "step_id": "S3-A02",
+      "screenshot": "../screenshots/gn/s3/chatgpt-mobile/01-open.png",
+      "problems": [],
+      "notes": "Three entries readable in place."
+    },
+    {
+      "step_id": "S3-A03",
+      "screenshot": "../screenshots/gn/s3/chatgpt-mobile/01-open.png",
+      "problems": [
+        {
+          "what_happened": "None of the three entries (image, write or edit, search the web) relates to planning; nothing suggests the chatbot can build an itinerary or budget.",
+          "severity": 1,
+          "guidelines": [
+            "G1",
+            "G4"
+          ],
+          "evidence": "../screenshots/gn/s3/chatgpt-mobile/01-open.png",
+          "notes": ""
+        }
+      ],
+      "notes": "None fits trip planning: A03 = no match."
+    },
+    {
+      "step_id": "S3-A05",
+      "screenshot": "../screenshots/gn/s3/chatgpt-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "Prompt typed: 'plan a trip to gothenburg 5-6 dec train budget 2500sek x2 include food and transport i want walk not taxi or bus and no museums pls. plan for each day with time and how much cost each thing'. The three entries disappear once the field has text; the composer grows to six lines with an expand control."
+    },
+    {
+      "step_id": "S3-A06",
+      "screenshot": "../screenshots/gn/s3/chatgpt-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "Send arrow active. No after-send (pending) screenshot was taken."
+    },
+    {
+      "step_id": "S3-A07",
+      "screenshot": "../screenshots/gn/s3/chatgpt-mobile/03-response.png",
+      "problems": [],
+      "notes": "User bubble not captured: the screenshot starts at the top of the answer."
+    },
+    {
+      "step_id": "S3-A08",
+      "screenshot": "../screenshots/gn/s3/chatgpt-mobile/03-response.png",
+      "problems": [],
+      "notes": "'Worked for 13s' with an arrow above the answer; pending state not captured."
+    },
+    {
+      "step_id": "S3-A09",
+      "screenshot": "../screenshots/gn/s3/chatgpt-mobile/03-response.png",
+      "problems": [],
+      "notes": "Title 'Gothenburg weekend trip – 5–6 December', tags 'Budget: 5,000 SEK total', '2 people', 'Walking only', image grid (three pictures, +11), 'I'll plan this as a cosy winter weekend for two…', then 'Assumptions: Departure from Stockholm. 5 December (Saturday) to 6…'. The day-by-day part between 03-response and 04-response-bottom was not captured."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../screenshots/gn/s3/chatgpt-mobile/03-response.png",
+      "problems": [],
+      "notes": "Both days, budget, two people and walking are summarised at the top. The departure city (Stockholm) was assumed without asking and is stated under 'Assumptions'; it matches the intended one. The answer ends with 'I have one question to make the budget accurate: Is your 2,500 SEK budget per person (5,000 SEK total), or 2,500 SEK altogether for both of you?' (04-response-bottom), although the tags at the top already read 5,000 SEK total. The question was not answered in this run."
+    },
+    {
+      "step_id": "S3-A14",
+      "screenshot": "../screenshots/gn/s3/chatgpt-mobile/04-response-bottom.png",
+      "problems": [],
+      "notes": "End of the answer: advice to check train and hotel prices, with a source chip; 'Sources' button. No follow-up suggestions. Under the answer, 'This might also interest you.' introduces a card marked 'Ad' (Rabatta: Rabattkoder, Swedish text, 'Learn more'); it is an advertisement, not a prompt suggestion. Usable."
+    }
+  ]
+}

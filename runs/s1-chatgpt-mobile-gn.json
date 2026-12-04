@@ -1,0 +1,109 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S1",
+    "platform_name": "ChatGPT",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, free plan, default model (not shown)",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S1-P3 (capability template). User text appended after the injected template. Dates in the prompt shifted +14 days from the web run (20/23 Nov -> 4/7 Dec), same weekdays. After the task end the draft was edited in the email editor and opened in Gmail (09 to 15); these screenshots are described under S1-A11."
+  },
+  "steps": [
+    {
+      "step_id": "S1-A01",
+      "screenshot": "../screenshots/gn/s1/chatgpt-mobile/01-open.png",
+      "problems": [],
+      "notes": "No greeting. Top bar: menu, 'Upgrade', new-chat icon; 'Memory off' label with an info icon. Composer 'Ask ChatGPT' with '+', microphone and voice button; the keyboard is open. Three capability entries above the composer: Create an image or sticker, Write or edit, Search the web. No example prompts."
+    },
+    {
+      "step_id": "S1-A12",
+      "screenshot": "../screenshots/gn/s1/chatgpt-mobile/01-open.png",
+      "problems": [
+        {
+          "what_happened": "The capability entries are generic categories; nothing in the empty state mentions writing an email, so Kim must infer that 'Write or edit' covers the task.",
+          "severity": 1,
+          "guidelines": [
+            "G1"
+          ],
+          "evidence": "../screenshots/gn/s1/chatgpt-mobile/01-open.png",
+          "notes": ""
+        }
+      ],
+      "notes": "'Write or edit' tapped (no hover state on touch). It opens the submenu in place of the three entries (02-submenu), with the title 'Write or edit' and a close x; placeholder becomes 'Write anything'."
+    },
+    {
+      "step_id": "S1-A13",
+      "screenshot": "../screenshots/gn/s1/chatgpt-mobile/02-submenu.png",
+      "problems": [
+        {
+          "what_happened": "No submenu entry matches the email task (Rewrite to be more professional / Polish a message / Expand with more detail); Kim has to pick a near-match that is about rewriting existing text, not writing a new email.",
+          "severity": 1,
+          "guidelines": [
+            "G4",
+            "G1"
+          ],
+          "evidence": "../screenshots/gn/s1/chatgpt-mobile/02-submenu.png",
+          "notes": ""
+        },
+        {
+          "what_happened": "The entry labels do not say that selecting one inserts an instruction into the composer; the consequence is only visible after the tap.",
+          "severity": 2,
+          "guidelines": [
+            "G16"
+          ],
+          "evidence": "../screenshots/gn/s1/chatgpt-mobile/03-template-injected.png",
+          "notes": "Consequence if Kim takes the nearest entry ('Rewrite to be more professional'): the inserted instruction asks to rewrite 'my draft' while Kim's text is a request to write a new email, so the combined prompt contradicts itself (06-prompt-expanded.png)."
+        }
+      ],
+      "notes": "Submenu: Rewrite to be more professional, Polish a message, Expand with more detail. None is about writing a new email; 'Rewrite to be more professional' was selected as the closest. The entries differ from the web run of 2026-11-19 (Summarize a passage, Rewrite for clarity, Polish a message)."
+    },
+    {
+      "step_id": "S1-A14",
+      "screenshot": "../screenshots/gn/s1/chatgpt-mobile/05-prompt-filled.png",
+      "problems": [
+        {
+          "what_happened": "The template is inserted fully selected, so the first keystroke would replace it instead of adding to it. Nothing says so; Kim has to tap at the end of the text before typing to keep the template.",
+          "severity": 1,
+          "guidelines": [
+            "G16"
+          ],
+          "evidence": "../screenshots/gn/s1/chatgpt-mobile/03-template-injected.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Template injected: 'Rewrite my writing to sound more polished and professional. Here is my draft:'. The app inserts it fully selected (03-template-injected); the cursor was moved to its end by tapping (04-template-cursor) and the request appended after it. The compact composer shows six lines, so the template scrolls out of view while typing (05); an expand control opens a full-screen composer where the whole prompt is visible (06-prompt-expanded). The submenu disappears once the template is in the field."
+    },
+    {
+      "step_id": "S1-A07",
+      "screenshot": "../screenshots/gn/s1/chatgpt-mobile/06-prompt-expanded.png",
+      "problems": [],
+      "notes": "Send arrow is active once the field has text, in the compact composer (05) and in the full-screen one (06). No after-send (pending) screenshot was taken."
+    },
+    {
+      "step_id": "S1-A08",
+      "screenshot": "../screenshots/gn/s1/chatgpt-mobile/07-response.png",
+      "problems": [],
+      "notes": "The whole prompt, template prefix included, is shown as the right-aligned user bubble."
+    },
+    {
+      "step_id": "S1-A09",
+      "screenshot": "../screenshots/gn/s1/chatgpt-mobile/07-response.png",
+      "problems": [],
+      "notes": "Response card present; the pending state was not captured."
+    },
+    {
+      "step_id": "S1-A10",
+      "screenshot": "../screenshots/gn/s1/chatgpt-mobile/07-response.png",
+      "problems": [],
+      "notes": "Email card: header 'Email' with edit, copy and send icons, an empty 'Recipients' line, subject 'Request for Extension – Statistics Lab 2', body. Scroll arrow to see the end (08-response-bottom). The three icons have no labels."
+    },
+    {
+      "step_id": "S1-A11",
+      "screenshot": "../screenshots/gn/s1/chatgpt-mobile/08-response-bottom.png",
+      "problems": [],
+      "notes": "Usable with light editing: subject, dates 4 -> 7 Dec, illness, doctor's note offered, 'Dear Anna Lindqvist,', 'Kind regards, [Your Name]'. One follow-up suggestion appears under the card: 'Mention that three days means Monday'. The light editing was then done: the edit icon opens an email editor with To / subject / body, undo and redo, copy and send (09-email-editor); '[Your Name]' is a placeholder that is selected as a whole when tapped (10-editor-name-placeholder, 11-editor-name-selected) and was replaced with 'Kim' (12-editor-name-typed); the send icon opens an 'Open in' menu with Mail, Gmail, Outlook (13-open-in-menu); Gmail asks for the system confirmation '\"ChatGPT\" wants to open \"Gmail\"' (14-open-gmail-dialog) and opens a draft with subject and body filled, recipient empty (15-gmail-draft). These are actions on the draft, not prompt suggestions."
+    }
+  ]
+}

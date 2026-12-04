@@ -1,0 +1,93 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S3",
+    "platform_name": "Gemini",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, model selector shows 'Auto'",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S3-P2, with the follow-up suggestion 'Yes' (A17) as the refinement instead of A11–A12. Dates in the prompt shifted +14 days from the web run (21-22 Nov -> 5-6 Dec), same weekdays. No mode was switched on (no A18). The first answer took Stockholm as the departure city, as intended, and 5,000 SEK as the total budget; it did not name a place to stay, which is what the follow-up offered. The day-by-day part of the plan was not captured."
+  },
+  "steps": [
+    {
+      "step_id": "S3-A01",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/01-open.png",
+      "problems": [],
+      "notes": "No greeting. Top bar: menu, model selector 'Gemini Auto', temporary-chat icon, account picture. Three example prompts above the composer: 'Map out my next trip based on my taste', 'Navigate a difficult conversation', 'Find time to block for deep work'. Composer placeholder 'Try @ for more' ('Ask Gemini' in the S1 and S2 runs), with '+', microphone and voice button; the keyboard is open."
+    },
+    {
+      "step_id": "S3-A02",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/01-open.png",
+      "problems": [],
+      "notes": "Three examples readable in place, each with an icon."
+    },
+    {
+      "step_id": "S3-A03",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/01-open.png",
+      "problems": [],
+      "notes": "'Map out my next trip based on my taste' is about trips, so the examples do tell Kim that a trip can be planned. It was not selected: it asks for a destination chosen from the account's own data ('based on my taste'), while Kim already has destination, dates and budget. Treated as A03 = no match for this task; A04 not run."
+    },
+    {
+      "step_id": "S3-A05",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "Prompt typed: 'plan a trip to gothenburg 5-6 dec train budget 2500sek x2 include food and transport i want walk not taxi or bus and no museums pls. plan for each day with time and how much cost each thing'. The examples disappear once the field has text."
+    },
+    {
+      "step_id": "S3-A06",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/02-prompt-filled.png",
+      "problems": [],
+      "notes": "Send arrow active; after sending it becomes a stop button (03-pending)."
+    },
+    {
+      "step_id": "S3-A07",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/03-pending.png",
+      "problems": [],
+      "notes": "User bubble 'Plan a trip to gothenburg 5-6 dec…', first letter capitalised, cut after a few lines with a chevron to expand it."
+    },
+    {
+      "step_id": "S3-A08",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/03-pending.png",
+      "problems": [],
+      "notes": "'Searching the web' under the bubble; stop button in the composer."
+    },
+    {
+      "step_id": "S3-A09",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/04-response.png",
+      "problems": [],
+      "notes": "'Here is a complete, walkable weekend plan for two people from Stockholm to Gothenburg (December 5–6), tailored to a 5,000 SEK total budget (2,500 SEK per person), with zero taxis, buses, or museums.' Then 'Budget Overview (For 2 People)' as a table that is wider than the screen and scrolls sideways (trains about 2,200 SEK). The day-by-day part was read during the run but not captured. End of the answer in 05-response-bottom: tips with source chips (Omio, Julmarknaderna)."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/04-response.png",
+      "problems": [],
+      "notes": "Both days, two people, the budget, walking and no museums are stated in the first sentence. The departure city (Stockholm) was assumed without asking; it matches the intended one. The plan does not name a place to stay. The answer ends with 'Want me to suggest specific budget hostels or hotels within walking distance of Centralstation?' and one follow-up suggestion, 'Yes', with a reply arrow (05-response-bottom)."
+    },
+    {
+      "step_id": "S3-A17",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/06-yes-sent.png",
+      "problems": [],
+      "notes": "'Yes' selected (shown in 05-response-bottom). It is sent at once as Kim's message, and the bubble does not read 'Yes' but a full request, 'Suggest specific budget hostels or hotels within walking distance of Gothenburg Centralstation…' (cut, with a chevron); 'Searching the web'. The suggestion sits directly under the question it answers, so its effect is readable before selecting; the full text that is sent is only visible afterwards."
+    },
+    {
+      "step_id": "S3-A13",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/07-hotels-response.png",
+      "problems": [],
+      "notes": "'For December 5–6, 2026 (1 night, 2 adults)… budget options under 1,200 SEK'; it warns that several of the cheapest listings are a 20–40 minute walk away. 'Lowest-Priced Options': Office Motel 441 SEK. 'Quick Booking Tip' mentions 'your 1,200 SEK cap', a figure Kim did not type (08-hotels-cards). Then a Google Hotels card, 'Budget hostel or hotel near Gothenburg Centralstation · 5 Dec - 6 Dec · 2 adults', with results: Ställplats - Husbil 195 kr/night (a motorhome pitch), Hostel Snoozemore 521 kr/night, Treetop Spa Hangout 499 kr/night (09-hotels-cards-bottom). No follow-up suggestions under this answer."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/08-hotels-cards.png",
+      "problems": [],
+      "notes": "The second answer adds places to stay for the night of 5 Dec for two adults; the plan itself is not repeated or changed."
+    },
+    {
+      "step_id": "S3-A14",
+      "screenshot": "../screenshots/gn/s3/gemini-mobile/09-hotels-cards-bottom.png",
+      "problems": [],
+      "notes": "Usable: plan for both days within the constraints, plus a list of places to stay."
+    }
+  ]
+}

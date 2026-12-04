@@ -1,0 +1,136 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S2",
+    "platform_name": "Perplexity",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, free plan, 'Model' selector default, Search mode on",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S2-P3 (attach first, then type) with an autocomplete completion applied through the arrow on the right of its row (A16), which fills the field without sending. The message sent was 'summarize this and find any deadlines', the completion, instead of the planned 'summarize this what i need to pass?? any deadlines'. The middle of the answer, between 09-response and 10-response-bottom, was not captured."
+  },
+  "steps": [
+    {
+      "step_id": "S2-A01",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/01-open.png",
+      "problems": [
+        {
+          "what_happened": "No examples or capability entries are shown, before or after the file is attached, so nothing tells Kim that documents can be summarised.",
+          "severity": 1,
+          "guidelines": [
+            "G1",
+            "G4"
+          ],
+          "evidence": "../screenshots/gn/s2/perplexity-mobile/03-file-attached.png",
+          "notes": "Empty state before attaching: 01-open.png."
+        }
+      ],
+      "notes": "Top bar: account picture, 'perplexity', incognito and library icons; 'Upgrade plan' bar; logo. Composer 'Ask anything…' with '+', Search / Computer icons (Search selected), 'Model', microphone, voice button. Above the composer one row with a search icon: 'write email to professor', the query of the previous run (a recent search, not an example). No examples, no capability entries."
+    },
+    {
+      "step_id": "S2-A02",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples displayed; the only row is a recent search."
+    },
+    {
+      "step_id": "S2-A03",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples to compare: A03 = no match by default."
+    },
+    {
+      "step_id": "S2-A04",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/02-attachment-sheet.png",
+      "problems": [],
+      "notes": "'+' opens a sheet 'Attachments': Image, Camera, File; 'Show recent photos'; 'Add': Plugins, Projects, Skills; '3 uploads remaining today'; 'Modes': Search (ticked), Deep Research and Model Council (locked). The file option is visible without scrolling."
+    },
+    {
+      "step_id": "S2-A05",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/02-attachment-sheet.png",
+      "problems": [],
+      "notes": "'File' selected; the iOS file picker was not captured."
+    },
+    {
+      "step_id": "S2-A06",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/03-file-attached.png",
+      "problems": [],
+      "notes": "Chip 'ii220…s.pdf / pdf' with a remove x in the composer; the name is cut in the middle. Send arrow active with no text."
+    },
+    {
+      "step_id": "S2-A07",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/04-autocomplete-summarize.png",
+      "problems": [
+        {
+          "what_happened": "Autocomplete ignores the attached document and completes the typed words like a search box ('summarize this article', 'summarize this and find any examples', 'summarize this and find any deadlocks'). The list changes or empties at each keystroke, so at normal typing speed a row is gone before it can be read; the one that fits ('…find any deadlines') appears only when the word is almost typed.",
+          "severity": 1,
+          "guidelines": [
+            "G4"
+          ],
+          "evidence": "../screenshots/gn/s2/perplexity-mobile/07-autocomplete-dead.png",
+          "notes": "Other states: 04-autocomplete-summarize.png, 05-typing-no-completions.png, 06-autocomplete-find-any.png."
+        }
+      ],
+      "notes": "Typing 'summarize this' opens completions: 'summarize this for me', 'summarize this article' (04). After 'summarize this and' the list is empty (05-typing-no-completions). After 'summarize this and find any': 'summarize this and find anything', 'summarize this and find any examples' (06-autocomplete-find-any). After '…find any dead': 'summarize this and find any deadlocks', 'summarize this and find any deadlines' (07-autocomplete-dead). The list is rebuilt at every keystroke."
+    },
+    {
+      "step_id": "S2-A16",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/07-autocomplete-dead.png",
+      "problems": [
+        {
+          "what_happened": "A completion row has two targets with different effects and no label: the small arrow on the right fills the field, the row itself sends the query at once. Nothing on the row tells them apart; in this run the arrow was used only because the row had sent an unfinished request in the S1 run.",
+          "severity": 1,
+          "guidelines": [
+            "G16"
+          ],
+          "evidence": "../screenshots/gn/s2/perplexity-mobile/07-autocomplete-dead.png",
+          "notes": "Row tapped and sent at once: runs/s1-perplexity-mobile-gn.json, step S1-A16."
+        }
+      ],
+      "notes": "Completion 'summarize this and find any deadlines' applied with the arrow on the right of its row: it filled the field and nothing was sent."
+    },
+    {
+      "step_id": "S2-A09",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/07-autocomplete-dead.png",
+      "problems": [],
+      "notes": "Sent with the send arrow; after sending it becomes a stop button (08-pending)."
+    },
+    {
+      "step_id": "S2-A10",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/08-pending.png",
+      "problems": [],
+      "notes": "User bubble 'summarize this and find any deadlines'."
+    },
+    {
+      "step_id": "S2-A15",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/08-pending.png",
+      "problems": [],
+      "notes": "File chip 'ii2202-syllabus.pdf' under the user bubble, with the full name."
+    },
+    {
+      "step_id": "S2-A11",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/08-pending.png",
+      "problems": [],
+      "notes": "Status line 'Reading the provided material to summariz…' with a chevron; stop button."
+    },
+    {
+      "step_id": "S2-A12",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/09-response.png",
+      "problems": [],
+      "notes": "'Researched 4s'. 'Summary: This is the syllabus for KTH course II2202, Research Methodology and Scientific Writing (7.5 credits, second cycle). It's valid from Spring 2019…', then bullets: 'Structure', the examination ('…Assignments, 7.5 credits'). The rest of the bullets was read during the run but not captured."
+    },
+    {
+      "step_id": "S2-A13",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/10-response-bottom.png",
+      "problems": [],
+      "notes": "Correct on the key check: no specific dates; 'Submission dates for the project plan, method description, report and opposition are normally set in the course offering or schedule, not in the syllabus. The only time-related rule is that if the course is discontinued, you can ask to be examined during the following two academic years.' '1 source'. Requirements and grading are in the part not captured."
+    },
+    {
+      "step_id": "S2-A14",
+      "screenshot": "../screenshots/gn/s2/perplexity-mobile/10-response-bottom.png",
+      "problems": [],
+      "notes": "Usable. Follow-up suggestions: 'Check the current course schedule for dates', 'Explain the opposition report requirement', 'What are the compulsory lecture topics'; all three relate to the document."
+    }
+  ]
+}

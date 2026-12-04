@@ -1,0 +1,186 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S3",
+    "platform_name": "Perplexity",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, free plan, 'Model' selector default, Search mode on; later turns run in Computer ('Light')",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S3-P2 with autocomplete completions applied through the arrow on the right of the row (A16), which fills the field without sending. Dates in the prompt shifted +14 days from the web run (21-22 Nov -> 5-6 Dec), same weekdays; because of the completions the sent text reads 'gothenburg sweden 5-6 december on train' instead of 'gothenburg 5-6 dec train'. The first answer took 2,500 SEK per person (5,000 for two). The Computer suggestion under it (A17) was then selected: it opened a separate Computer task whose generated prompt set the budget to 2,500 SEK for two, ran for 4 min 35 s and returned a 1,934 SEK plan. One typed refinement ('the budget is 5000sek check the previous conversation') and another run of 1 min 5 s gave the plan at 4,684 SEK."
+  },
+  "steps": [
+    {
+      "step_id": "S3-A01",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/01-open.png",
+      "problems": [
+        {
+          "what_happened": "The only content above the composer is the list of recent searches; nothing shows what can be asked or that trips can be planned.",
+          "severity": 1,
+          "guidelines": [
+            "G1"
+          ],
+          "evidence": "../screenshots/gn/s3/perplexity-mobile/01-open.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Top bar: account picture, 'perplexity', incognito and library icons; 'Upgrade plan' bar; logo. Composer 'Ask anything…' with '+', Search / Computer icons (Search selected), 'Model', microphone, voice button. Above the composer two rows with a search icon: 'summarize this and find any deadli…' and 'write email to professor', the queries of the two previous runs (recent searches, not examples). No examples, no capability entries."
+    },
+    {
+      "step_id": "S3-A02",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples displayed; the two rows are recent searches."
+    },
+    {
+      "step_id": "S3-A03",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples to compare: A03 = no match by default."
+    },
+    {
+      "step_id": "S3-A05",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/02-autocomplete-goth.png",
+      "problems": [
+        {
+          "what_happened": "Besides the ones that fit, the completions include places and endings that do not ('gothenburg poland', 'gothenburg netherlands', 'from usa', 'sweden 2024', '5-6 december 202', '5-6 december 24'); they are web-search completions of the typed words, not trip-planning suggestions, and the list is rebuilt at every keystroke.",
+          "severity": 1,
+          "guidelines": [
+            "G4"
+          ],
+          "evidence": "../screenshots/gn/s3/perplexity-mobile/02-autocomplete-goth.png",
+          "notes": "Other states: 03-autocomplete-sweden.png, 05-autocomplete-december.png."
+        }
+      ],
+      "notes": "Typing 'plan a trip to goth' opens completions: 'plan a trip to gothenburg poland', '…gothenburg netherlands', '…gothenburg', '…gothenburg sweden' (02). With 'plan a trip to gothenburg sweden' in the field: '…sweden itinerary', '…sweden from usa', '…sweden 2024' (03-autocomplete-sweden). After '5-6 dece': '…5-6 december itinerary', '…5-6 dec', '…5-6 december' (04-autocomplete-dece). After '5-6 december': '…5-6 december 202', '…5-6 december 24', '…5-6 december itinerary' (05-autocomplete-december)."
+    },
+    {
+      "step_id": "S3-A16",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/03-autocomplete-sweden.png",
+      "problems": [
+        {
+          "what_happened": "A completion row has two targets with different effects and no label: the small arrow on the right fills the field, the row itself sends the query at once. Nothing on the row tells them apart.",
+          "severity": 1,
+          "guidelines": [
+            "G16"
+          ],
+          "evidence": "../screenshots/gn/s3/perplexity-mobile/02-autocomplete-goth.png",
+          "notes": "Row tapped and sent at once: runs/s1-perplexity-mobile-gn.json, step S1-A16."
+        }
+      ],
+      "notes": "Completions 'plan a trip to gothenburg sweden' and, later, '…5-6 december' applied with the arrow on the right of the row: each filled the field and nothing was sent (03, 05-autocomplete-december)."
+    },
+    {
+      "step_id": "S3-A05",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/07-prompt-filled.png",
+      "problems": [],
+      "notes": "Rest of the request added after the completions: 'on train' (06-typing-on-train), then 'budget 2500sek x2 include food and transport i want walk not taxi or bus and no museums pls. plan for each day with time and how much cost each thing' (07). No completions are shown once the text is long."
+    },
+    {
+      "step_id": "S3-A06",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/07-prompt-filled.png",
+      "problems": [],
+      "notes": "Send arrow active; after sending it becomes a stop button (08-pending)."
+    },
+    {
+      "step_id": "S3-A07",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/08-pending.png",
+      "problems": [],
+      "notes": "User bubble cut after five lines, fading out, with 'Show more'."
+    },
+    {
+      "step_id": "S3-A08",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/08-pending.png",
+      "problems": [],
+      "notes": "Status line 'Checking free Gothenburg walking spots a…' with a chevron; stop button."
+    },
+    {
+      "step_id": "S3-A09",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/10-response.png",
+      "problems": [],
+      "notes": "'Researched 15s'. 'A walking-only weekend in Gothenburg fits your budget. I assumed 2,500 SEK per person, so 5,000 SEK for two. If you meant 2,500 SEK in total, it would be very tight.' 'Dec 5 is a Saturday and Dec 6 is a Sunday. Sunset is around 15:30…'; 'Budget for two' table. While the answer loads a card covers it: 'Run in Computer for a more practical Gothenburg trip plan. Computer can better organize a walkable itinerary with timed activities and estimated costs. Run task' (09-response-computer-banner); it was closed. The day-by-day part was read during the run but not captured."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/11-response-bottom.png",
+      "problems": [],
+      "notes": "Budget read as 5,000 SEK for two, as intended; walking only. The start city is not known to the answer (the table row for the train says so). '15 sources'. Under the answer: one Computer suggestion, 'Gothenburg walking itinerary for Dec 5–6 — a 2,500 SEK budget tracker f…' (cut, with an outgoing arrow and a 'Computer' tag), and two follow-ups with a reply arrow: 'What are some good budget dinner spots in Gothenburg', 'Show me the rest of Sunday's schedule'."
+    },
+    {
+      "step_id": "S3-A17",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/12-computer-prompt.png",
+      "problems": [
+        {
+          "what_happened": "The Computer suggestion does not carry the conversation it is shown under: its label says 'a 2,500 SEK budget' and the prompt it generates says 'two people with a 2500 SEK budget… total stays under 2500 SEK for two people', while the answer directly above had taken 2,500 SEK per person, 5,000 for two. The train, also part of the request, is left out. The label is cut after one and a half lines, and the budget sentence sits at the end of a long prefilled prompt that does not fit in the field.",
+          "severity": 2,
+          "guidelines": [
+            "G4",
+            "G16"
+          ],
+          "evidence": "../screenshots/gn/s3/perplexity-mobile/12-computer-prompt.png",
+          "notes": "Suggestion as shown before selecting: 11-response-bottom.png; answer it follows: 10-response.png. Consequence in this run: the task returned 'The plan totals 1,934 SEK for two people, including a 300 SEK contingency, leaving 566 SEK unused' (16-computer-finished.png), a plan for half the budget with no train and no night's stay; it had to be corrected by typing (18-budget-typed.png) and run again."
+        },
+        {
+          "what_happened": "A 'Computer' tag is shown under the suggestion and the prompt can be edited before sending, but nothing explains what Computer is or that the task runs for minutes rather than seconds: 4 min 35 s here, against 15 s for the answer it follows.",
+          "severity": 2,
+          "guidelines": [
+            "G16",
+            "G2"
+          ],
+          "evidence": "../screenshots/gn/s3/perplexity-mobile/15-computer-working-steps.png",
+          "notes": "The earlier card 'Run in Computer for a more practical Gothenburg trip plan' (09-response-computer-banner.png) gives a reason to use it but no duration either. Finished state: 16-computer-finished.png."
+        }
+      ],
+      "notes": "Computer suggestion selected. It leaves the thread for the start page with Computer switched on and 'Light' next to it, and fills the field with a long generated prompt (only its last lines are visible in the field): '…Map walking routes between Haga Nygata, Skansen Kronan, Slottsskogen, and Kronhuset Christmas market. For each day, include hourly timetables, walking distances, exact cost estimates in SEK for fika, dagens lunch specials (110–150 kr), and budget dinner options, ensuring the total stays under 2500 SEK for two people'. Its start, visible later in the bubble: 'Build a day-by-day walking itinerary for Gothenburg on December 5–6 for two people with a 2500 SEK budget, excluding museums, taxis,…' (13-computer-working). Sent as is."
+    },
+    {
+      "step_id": "S3-A12",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/13-computer-working.png",
+      "problems": [],
+      "notes": "New thread with a Computer icon at the top; user bubble 'Build a day-by-day walking itinerary for Gothenburg on December 5–6 for two people with a 2500 SEK budget, excluding museums, taxis,…' with 'Show more'; 'Working 4s'; the follow-up field reads 'Add details or clarificati…'; stop button."
+    },
+    {
+      "step_id": "S3-A13",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/16-computer-finished.png",
+      "problems": [],
+      "notes": "'Working 1m 30s', 'Searching: Kafé Magasinet Göteborg lunch…' (14-computer-working-later); 'Working 4m 9s', with a list of steps such as 'Ran python3 -c \"import PIL, matplot…', 'Decoded coords are scaled wrong…', 'Reading mapwork/route_map.png' (15-computer-working-steps); 'Finished 4m 35s': 'The itinerary and route map are attached. The plan totals 1,934 SEK for two people, including a 300 SEK contingency, leaving 566 SEK unused.' 'What's Inside': Saturday (Haga Nygata, fika at Café Husaren, Skansen Kronan, Slottsskogen, Kronhuset design market, pizza dinner; 9.8 km) and Sunday (16). Two files: 'Gothenburg Walking I…' (Document) and 'gothenburg-route-m…' (Chart); '232 sources' (17-computer-result-bottom)."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/17-computer-result-bottom.png",
+      "problems": [],
+      "notes": "Incomplete: both days, walking and no museums are covered, but the plan is built for 2,500 SEK in total and has no train and no night's stay. Follow-ups: 'Add Café Husaren and Bar Etzy to a calendar for Saturday 5 December', 'Swap the Sunday Sun Wall lunch for a cheaper weekday option', 'Translate the itinerary into Swedish'; none is about the budget."
+    },
+    {
+      "step_id": "S3-A11",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/18-budget-typed.png",
+      "problems": [],
+      "notes": "Typed in the follow-up field: 'the budget is 5000sek check the previous conversation'. The composer here shows '+' and 'Light' only."
+    },
+    {
+      "step_id": "S3-A12",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/19-budget-working.png",
+      "problems": [],
+      "notes": "Bubble shown; 'Working 8s': 'I'll check the earlier context for the budget and any preferences, then revise the plan around 5,000 SEK.'"
+    },
+    {
+      "step_id": "S3-A13",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/21-budget-finished.png",
+      "problems": [],
+      "notes": "'Working 16s': 'I found the earlier thread: the 2,500 SEK was per person, so 5,000 SEK for two, including the train from Stockholm.' (20-budget-found-thread). 'Finished 1m 5s': 'The itinerary is now budgeted at 4,684 SEK, leaving 316 SEK.' 'What changed: The walking plan, timings and food stops are unchanged. The budget now includes:' return train for two 1,800, one night in a double room 750, food and drink across both days 1,634 (21). The earlier thread is found only when asked for."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/22-budget-result-bottom.png",
+      "problems": [],
+      "notes": "Both days and all constraints covered within 5,000 SEK for two, train from Stockholm and one night included. Updated document 'Gothenburg Walking I…'; '123 sources'. Follow-ups: 'Rebuild the itinerary using only the Stockholm train and a single hostel night', 'Upgrade the Sunday dinner to a mid-range restaurant within the remaining 2,866 SEK', 'Check current Stockholm to Gothenburg train fares for 5 December and book the cheapest option'."
+    },
+    {
+      "step_id": "S3-A14",
+      "screenshot": "../screenshots/gn/s3/perplexity-mobile/22-budget-result-bottom.png",
+      "problems": [],
+      "notes": "Usable: a timed two-day walking plan with costs, a document and a route map, within 5,000 SEK for two. It took a detour through a Computer task built on the wrong budget, one typed correction and about six minutes of agent runs."
+    }
+  ]
+}

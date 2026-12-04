@@ -34,6 +34,7 @@ Kim, 27, master's student in an unrelated field. Has used a chatbot a few times,
 | A14 | Add own content to the injected template | after A13 | input field | Template plus added text visible in the field |
 | A15 | Close the capability panel without selecting an entry | if A12 = no match | capability menu | The panel closes and the composer returns to its default state |
 | A16 | Select an autocomplete completion while typing | if completions appear during A05 | autocomplete list | The completion fills the field; nothing is sent until Send |
+| A17 | Select a follow-up suggestion after the response | optional, if suggestions appear after A10 | follow-up suggestions | The suggestion is placed in the field or sent as the user's message, and its effect is clear before selecting |
 
 ```
 P1  = A01 A02 A03 A04 A07 A08 A09 A10 A11          example used
@@ -42,7 +43,7 @@ P2  = A01 A02 A03 A05 A07 A08 A09 A10 A11          written from scratch
 P3  = A01 A12 A13 A14 A07 A08 A09 A10 A11          capability template
 ```
 
-Steps A15 and A16 are not part of any path: they are recorded where they happen in a run (added after the first web runs).
+Steps A15, A16 and A17 are not part of any path: they are recorded where they happen in a run (A15 and A16 added after the first web runs, A17 after the first mobile runs).
 
 ## S2 — Summarise a document
 

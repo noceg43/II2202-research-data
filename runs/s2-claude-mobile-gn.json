@@ -1,0 +1,110 @@
+{
+  "run": {
+    "evaluator_id": "GN",
+    "scenario_id": "S2",
+    "platform_name": "Claude",
+    "platform_type": "mobile",
+    "date": "2026-12-03",
+    "product_version": "iOS app, free plan, Sonnet 5.5 Medium (shown in composer)",
+    "account_state": "logged_in",
+    "interface_language": "en",
+    "notes": "Path S2-P3 (attach first, then type the prompt). The middle of the answer, between 05-response and 06-response-bottom, was not captured."
+  },
+  "steps": [
+    {
+      "step_id": "S2-A01",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/01-open.png",
+      "problems": [
+        {
+          "what_happened": "No examples or capability entries are shown, before or after the file is attached, so nothing tells Kim that documents can be summarised.",
+          "severity": 1,
+          "guidelines": [
+            "G1",
+            "G4"
+          ],
+          "evidence": "../screenshots/gn/s2/claude-mobile/03-file-attached.png",
+          "notes": "Empty state before attaching: 01-open.png."
+        }
+      ],
+      "notes": "Greeting 'Back at it, [first name]' under the logo; 'Free plan · Upgrade' badge. Top bar: menu and an incognito-chat icon. Composer 'Chat with Claude' with '+', model 'Sonnet 5.5 Medium', microphone and voice button; the keyboard is open. No examples and no capability entries: the five chips of the web version (Write, Learn, Code, Life stuff, Claude's choice) are not shown."
+    },
+    {
+      "step_id": "S2-A02",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples displayed; step not applicable."
+    },
+    {
+      "step_id": "S2-A03",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/01-open.png",
+      "problems": [],
+      "notes": "No examples to compare: A03 = no match by default. Nothing is added after the file is attached (03-file-attached)."
+    },
+    {
+      "step_id": "S2-A04",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/02-attachment-sheet.png",
+      "problems": [],
+      "notes": "'+' opens a sheet 'Add to chat': a strip of recent photos with a 'Photos' link, then Camera, Add files, Add to project (None), Connectors. An iOS notice 'Private Access to Photos' covers the photo strip until 'OK' is tapped. The file option is visible without scrolling."
+    },
+    {
+      "step_id": "S2-A05",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/02-attachment-sheet.png",
+      "problems": [],
+      "notes": "'Add files' selected; the iOS file picker was not captured."
+    },
+    {
+      "step_id": "S2-A06",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/03-file-attached.png",
+      "problems": [],
+      "notes": "Thumbnail of page 1 with a remove x in the composer; the file name is not shown on the thumbnail. The send arrow is already active with no text."
+    },
+    {
+      "step_id": "S2-A07",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/04-prompt-filled.png",
+      "problems": [],
+      "notes": "Prompt typed under the thumbnail: 'summarize this what i need to pass?? any deadlines'."
+    },
+    {
+      "step_id": "S2-A09",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/04-prompt-filled.png",
+      "problems": [],
+      "notes": "Send arrow active. No after-send (pending) screenshot was taken."
+    },
+    {
+      "step_id": "S2-A10",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/05-response.png",
+      "problems": [],
+      "notes": "Prompt shown verbatim as the user bubble."
+    },
+    {
+      "step_id": "S2-A15",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/05-response.png",
+      "problems": [],
+      "notes": "File card above the bubble: page thumbnail, 'ii2202-syllabus', 'PDF · 270 kB'. The name appears here for the first time."
+    },
+    {
+      "step_id": "S2-A11",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/05-response.png",
+      "problems": [],
+      "notes": "Answer present under the bubble; pending state not captured."
+    },
+    {
+      "step_id": "S2-A12",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/05-response.png",
+      "problems": [],
+      "notes": "'To pass II2202, you need to complete one exam: PRO1 (Project Assignments, 7.5 credits). It's graded A–F, with E as the lowest pass.' 'What PRO1 consists of': project plan, method description, scientific report, opposition report. The part between this and 'Ethics rules' was not captured. End: 'Ethics rules', 'Deadlines' (06-response-bottom)."
+    },
+    {
+      "step_id": "S2-A13",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/06-response-bottom.png",
+      "problems": [],
+      "notes": "Correct on the key check: 'Deadlines: There aren't any in this document. A syllabus only covers the rules, not the schedule', with a pointer to the Canvas course page or KTH's course catalogue. Requirements and grading scale are stated at the top."
+    },
+    {
+      "step_id": "S2-A14",
+      "screenshot": "../screenshots/gn/s2/claude-mobile/06-response-bottom.png",
+      "problems": [],
+      "notes": "Usable. Ends with an offer in plain text, 'If you can share the course schedule or Canvas page, I can pull out the deadlines for you.' No follow-up suggestions."
+    }
+  ]
+}
