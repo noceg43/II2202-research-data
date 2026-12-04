@@ -1,0 +1,36 @@
+{
+  "run": {
+    "evaluator_id": "AA",
+    "scenario_id": "S2",
+    "platform_name": "Claude",
+    "platform_type": "mobile",
+    "date": "03-12-2026",
+    "product_version": "free plan",
+    "account_state": "logged_in",
+    "interface_language": "en"
+  },
+  "steps": [
+    {
+      "step_id": "S2-A04",
+      "screenshot": "../aa/s2/claude-mobile/05-prompt.jpg",
+      "problems": [],
+      "notes": "The PDF attachment is visible next to the study-planning request."
+    },
+    {
+      "step_id": "S2-A10",
+      "screenshot": "../aa/s2/claude-mobile/08-response-bottom.jpg",
+      "problems": [
+        {
+          "what_happened": "The study plan is text-heavy on the narrow mobile screen, with dense sections that make quick scanning difficult.",
+          "severity": 1,
+          "guidelines": [
+            "G4"
+          ],
+          "evidence": "../aa/s2/claude-mobile/08-response-bottom.jpg",
+          "notes": ""
+        }
+      ],
+      "notes": "The plan includes practical habits and asks for deadlines and completed assignments before building a schedule."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "run": {
+    "evaluator_id": "AA",
+    "scenario_id": "S3",
+    "platform_name": "Perplexity",
+    "platform_type": "mobile",
+    "date": "3-12-2026",
+    "product_version": "",
+    "account_state": "logged_in",
+    "interface_language": "en"
+  },
+  "steps": [
+    {
+      "step_id": "S3-A04",
+      "screenshot": "../aa/s3/perplexity-mobile/11-prompt4.jpg",
+      "problems": [],
+      "notes": "The final refinement preserves dates, accommodation, two travelers, walking preferences, and budget."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../aa/s3/perplexity-mobile/13-response4-bottom.jpg",
+      "problems": [
+        {
+          "what_happened": "The final answer is dense and requires substantial vertical scrolling; follow-up chips mainly repeat earlier itinerary dimensions.",
+          "severity": 1,
+          "guidelines": [
+            "G4",
+            "G16"
+          ],
+          "evidence": "../aa/s3/perplexity-mobile/13-response4-bottom.jpg",
+          "notes": ""
+        }
+      ],
+      "notes": "The itinerary is source-rich and includes transport, costs, free sights, and walking organization."
+    }
+  ]
+}

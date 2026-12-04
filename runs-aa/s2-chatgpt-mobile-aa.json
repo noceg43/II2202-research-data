@@ -1,0 +1,37 @@
+{
+  "run": {
+    "evaluator_id": "AA",
+    "scenario_id": "S2",
+    "platform_name": "ChatGPT",
+    "platform_type": "mobile",
+    "date": "03-12-2026",
+    "product_version": "free plan, default model (not shown)",
+    "account_state": "logged_in",
+    "interface_language": "en"
+  },
+  "steps": [
+    {
+      "step_id": "S2-A04",
+      "screenshot": "../aa/s2/chatgpt-mobile/05-automatic-prompt.jpg",
+      "problems": [],
+      "notes": "The attached syllabus is visible and the study-guide request is explicit."
+    },
+    {
+      "step_id": "S2-A10",
+      "screenshot": "../aa/s2/chatgpt-mobile/10-response-bottom.jpg",
+      "problems": [
+        {
+          "what_happened": "The checklist reports 0 of 15 completed and provides no in-place way to mark topics complete.",
+          "severity": 2,
+          "guidelines": [
+            "G16",
+            "G4"
+          ],
+          "evidence": "../aa/s2/chatgpt-mobile/10-response-bottom.jpg",
+          "notes": ""
+        }
+      ],
+      "notes": "The response gives broad course priorities and appropriately warns that the syllabus lacks the detailed textbook content."
+    }
+  ]
+}

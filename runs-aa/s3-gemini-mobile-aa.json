@@ -1,0 +1,37 @@
+{
+  "run": {
+    "evaluator_id": "AA",
+    "scenario_id": "S3",
+    "platform_name": "Gemini",
+    "platform_type": "mobile",
+    "date": "03-12-2026",
+    "product_version": "",
+    "account_state": "logged_in",
+    "interface_language": "en"
+  },
+  "steps": [
+    {
+      "step_id": "S3-A04",
+      "screenshot": "../aa/s3/gemini-mobile/08-prompt-selected.jpg",
+      "problems": [],
+      "notes": "The place refinement includes food preferences and the 2,000 SEK budget."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../aa/s3/gemini-mobile/10-response-bottom.jpg",
+      "problems": [
+        {
+          "what_happened": "The Maps result opens place pins that do not clearly match the proposed itinerary, creating uncertainty about the recommendations.",
+          "severity": 2,
+          "guidelines": [
+            "G2",
+            "G4"
+          ],
+          "evidence": "../aa/s3/gemini-mobile/10-response-bottom.jpg",
+          "notes": ""
+        }
+      ],
+      "notes": "The itinerary is detailed and offers transport and indoor alternatives, but some place data remains unverified."
+    }
+  ]
+}

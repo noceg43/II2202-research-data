@@ -1,0 +1,37 @@
+{
+  "run": {
+    "evaluator_id": "AA",
+    "scenario_id": "S3",
+    "platform_name": "ChatGPT",
+    "platform_type": "mobile",
+    "date": "03-12-2026",
+    "product_version": "free plan, default model (not shown)",
+    "account_state": "logged_in",
+    "interface_language": "en"
+  },
+  "steps": [
+    {
+      "step_id": "S3-A04",
+      "screenshot": "../aa/s3/chatgpt-mobile/07-refine-prompt.jpg",
+      "problems": [],
+      "notes": "The refined prompt preserves the two-person budget and asks for a practical itinerary."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../aa/s3/chatgpt-mobile/09-refine-response-bottom.jpg",
+      "problems": [
+        {
+          "what_happened": "The itinerary mixes useful recommendations with an ad and asks for exact dates without explaining that they are required for accurate fare checks.",
+          "severity": 1,
+          "guidelines": [
+            "G2",
+            "G16"
+          ],
+          "evidence": "../aa/s3/chatgpt-mobile/09-refine-response-bottom.jpg",
+          "notes": ""
+        }
+      ],
+      "notes": "The recommendations include current caveats and a practical train-planning step."
+    }
+  ]
+}
