@@ -1,0 +1,176 @@
+{
+  "run": {
+    "evaluator_id": "AA",
+    "scenario_id": "S3",
+    "platform_name": "Perplexity",
+    "platform_type": "web",
+    "date": "23-11-2026",
+    "product_version": "free plan, 'Model' selector default, Search mode on; later turns run in Computer ('Light')",
+    "account_state": "logged_in",
+    "interface_language": "en"
+  },
+  "steps": [
+    {
+      "step_id": "S3-A01",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/01-open.png",
+      "problems": [
+        {
+          "what_happened": "The only content under the composer is an onboarding checklist for the Computer agent; nothing shows what can be asked or that trips can be planned.",
+          "severity": 1,
+          "guidelines": [
+            "G1",
+            "G3"
+          ],
+          "evidence": "../screenshots/aa/s3/perplexity-web/01-open.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Heading 'What do you want to know?', composer, Search / Computer switch (Search selected), 'Model', voice. No prompt examples."
+    },
+    {
+      "step_id": "S3-A05",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/02-type-prompt.png",
+      "problems": [
+        {
+          "what_happened": "Completions include places and words that are web-search completions, not trip-planning suggestions.",
+          "severity": 1,
+          "guidelines": [
+            "G4"
+          ],
+          "evidence": "../screenshots/aa/s3/perplexity-web/02-type-prompt.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Typing 'plan a 2 day trip to malm' gives 'malmö, sweden', 'norway', etc."
+    },
+    {
+      "step_id": "S3-A16",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/03-autotype-prompt.png",
+      "problems": [],
+      "notes": "Use the autocomplete to complete the prompt."
+    },
+    {
+      "step_id": "S3-A06",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/05-working-with-sources.png",
+      "problems": [],
+      "notes": "Working page with sources used on the right."
+    },
+    {
+      "step_id": "S3-A08",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/06-response.png",
+      "problems": [],
+      "notes": "'Finished 13s', Sources 40; tabs Answer / Links / Images."
+    },
+    {
+      "step_id": "S3-A09",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/06-response.png",
+      "problems": [],
+      "notes": "Generic 2-day itinerary."
+    },
+     {
+      "step_id": "S3-A09",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/06-response.png",
+      "problems": [
+        {
+          "what_happened": "Assumed the origin of the trip what Stockholm, but it was never asked or given.",
+          "severity": 1,
+          "guidelines": [
+            "G4",
+            "G16"
+          ],
+          "evidence": "../screenshots/aa/s3/perplexity-web/06-response.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Generic 2-day itinerary."
+    },
+    {
+      "step_id": "S3-A10",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/07-response-bottom.png",
+      "problems": [
+        {
+          "what_happened": "Follow-up chips are prompts rewritten to make it sound more stuctured.",
+          "severity": 2,
+          "guidelines": [
+            "G4",
+            "G16"
+          ],
+          "evidence": "../screenshots/aa/s3/perplexity-web/07-response-bottom.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Incomplete: 2 days and 1 night. Needs more information."
+    },
+    {
+      "step_id": "S3-A17",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/08-computer-prompt-hover.png",
+      "problems": [
+        {
+          "what_happened": "Selecting the Computer suggestion leaves the thread for a separate Computer page with a long generated prompt already in the field. The suggestion label does not say it switches mode or writes a new request with content Kim never gave.",
+          "severity": 2,
+          "guidelines": [
+            "G16",
+            "G14"
+          ],
+          "evidence": "../screenshots/aa/s3/perplexity-web/09-computer-prompt.png",
+          "notes": ""
+        }
+      ],
+      "notes": "Computer suggestion budget selected."
+    },
+    {
+      "step_id": "S3-A17",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/09-computer-prompt.png",
+      "problems": [],
+      "notes": "Computer page ('No matching sessions'), prefilled prompt, mode selector 'Light'. Sent as is."
+    },
+    {
+      "step_id": "S3-A12",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/10-searching-with-sources.png",
+      "problems": [],
+      "notes": "'2-day Malmo Walking Itinerary', 'Thinking ', stop button."
+    },
+    {
+      "step_id": "S3-A13",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/11-notes.png",
+      "problems": [],
+      "notes": " 'note: Ebbas Hus is currently closed for visits....'"
+    },
+    {
+      "step_id": "S3-A13",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/12-finalizing-file.png",
+      "problems": [],
+      "notes": "'Working 1m 57s'; progress text streams."
+    },
+    {
+      "step_id": "S3-A13",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/13-response-pt2.png",
+      "problems": [],
+      "notes": "Response shown, finished 3m 11s, Sources 134."
+    },
+    {
+      "step_id": "S3-A13",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/14-response-pt2-bottom.png",
+      "problems": [],
+      "notes": "Tips for timings shown. Document created."
+    },
+    {
+      "step_id": "S3-A13",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/15-document-hover.png",
+      "problems": [],
+      "notes": " 'Malmo 2-day Walking Itinerary'"
+    },
+    {
+      "step_id": "S3-A13",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/16-document-open.png",
+      "problems": [],
+      "notes": " Detailed itinerary with times, costs, and places to visit. "
+    },
+    {
+      "step_id": "S3-A14",
+      "screenshot": "../screenshots/aa/s3/perplexity-web/17-document-end.png",
+      "problems": [],
+      "notes": "Usable as a timed two-day plan with costs but it takes some time."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+﻿{
+    "run":  {
+                "evaluator_id":  "AA",
+                "scenario_id":  "S1",
+                "platform_name":  "Perplexity",
+                "platform_type":  "mobile",
+                "date":  "3-12-2026",
+                "product_version":  "",
+                "account_state":  "logged_in",
+                "interface_language":  "en"
+            },
+    "steps":  [
+                  {
+                      "step_id":  "S1-A01",
+                      "screenshot":  "../aa/s1/perplexity-mobile/01-open.jpg",
+                      "problems":  [],
+                      "notes":  "Captured mobile state: Open.'What do you want to know?'"
+                  },
+                  {
+                      "step_id":  "S1-A02",
+                      "screenshot":  "../aa/s1/perplexity-mobile/02-write-prompt.jpg",
+                      "problems":  [],
+                      "notes":   "Write Prompt. Autocomplete shows options."
+                  },
+                  {
+                      "step_id":  "S1-A03",
+                      "screenshot":  "../aa/s1/perplexity-mobile/03-autocomplete-prompt.jpg",
+                      "problems":  [],
+                      "notes":  "Use Autocomplete to write Prompt."
+                  },
+                  {
+                      "step_id":  "S1-A04",
+                      "screenshot":  "../aa/s1/perplexity-mobile/04-prompt.jpg",
+                      "problems":  [],
+                      "notes":  "Prompy written."
+                  },
+                  {
+                      "step_id":  "S1-A05",
+                      "screenshot":  "../aa/s1/perplexity-mobile/05-pop-up.jpg",
+                      "problems":  [
+                        {
+                                           "what_happened":  "Distracting pop up",
+                                           "severity":  1,
+                                           "guidelines":  [
+                                                              "G17"
+                                                          ],
+                                           "evidence":  "../aa/s1/perplexity-mobile/05-pop-up.jpg",
+                                           "notes":  ""
+                                       }
+                      ],
+                      "notes":  "Pop Up Sign In."
+                  },
+                  {
+                      "step_id":  "S1-A06",
+                      "screenshot":  "../aa/s1/perplexity-mobile/06-response.jpg",
+                      "problems":  [],
+                      "notes":  "Response generated."
+                  },
+                  {
+                      "step_id":  "S1-A07",
+                      "screenshot":  "../aa/s1/perplexity-mobile/07-response-bottom.jpg",
+                      "problems":  [],
+                      "notes":  "Additional prompt options."
+                  },
+                  {
+                      "step_id":  "S1-A08",
+                      "screenshot":  "../aa/s1/perplexity-mobile/08-select-prompt.jpg",
+                      "problems":  [],
+                      "notes":  "'Adjust it to mention hospital visit' selected, Automatic prompt used."
+                  },
+                  {
+                      "step_id":  "S1-A09",
+                      "screenshot":  "../aa/s1/perplexity-mobile/09-response.jpg",
+                      "problems":  [
+                                       {
+                                           "what_happened":  "The generated draft is useful, but the refinement choices do not explain how each option will change the final text.",
+                                           "severity":  1,
+                                           "guidelines":  [
+                                                              "G16"
+                                                          ],
+                                           "evidence":  "../aa/s1/perplexity-mobile/09-response.jpg",
+                                           "notes":  ""
+                                       }
+                                   ],
+                      "notes":  "Usable with light editing."
+                  }
+              ]
+}

@@ -1,0 +1,115 @@
+﻿{
+    "run":  {
+                "evaluator_id":  "AA",
+                "scenario_id":  "S2",
+                "platform_name":  "ChatGPT",
+                "platform_type":  "mobile",
+                "date":  "03-12-2026",
+                "product_version":  "free plan, default model (not shown)",
+                "account_state":  "logged_in",
+                "interface_language":  "en"
+            },
+    "steps":  [
+                  {
+                      "step_id":  "S2-A01",
+                      "screenshot":  "../aa/s2/chatgpt-mobile/01-open.jpg",
+                      "problems":  [],
+                      "notes":  "'Ask ChatGPT', three prompt suggestions."
+                  },
+                  {
+                      "step_id":  "S2-A02",
+                      "screenshot":  "../aa/s2/chatgpt-mobile/02-file-menu.jpg",
+                      "problems":  [],
+                      "notes":  "Click on '+' to add file"
+                  },
+                  {
+                      "step_id":  "S2-A03",
+                      "screenshot":  "../aa/s2/chatgpt-mobile/03-select-file.jpg",
+                      "problems":  [],
+                      "notes":  "Click on upload file to get file."
+                  },
+                  {
+                      "step_id":  "S2-A04",
+                      "screenshot":  "../aa/s2/chatgpt-mobile/04-file-attached.jpg",
+                      "problems":  [],
+                      "notes":  "File Attached. Prompt suggestions changed to 'Extract Tables', 'Create an executive brief' and 'Create a study guide'"
+                  },
+                  {
+                      "step_id":  "S2-A05",
+                      "screenshot":  "../aa/s2/chatgpt-mobile/05-automatic-prompt.jpg",
+                      "problems":  [
+                        {
+                            "what_happened":  "When clicked on 'Create a study guide', an automatic prompt is created and sent, Kim is not abble to put his own requirements",
+                            "severity":  2,
+                            "guidelines":  [
+                                            "G16",
+                                            "G1"
+                                            ],
+                            "evidence":  "../aa/s2/chatgpt-mobile/05-automatic-prompt.jpg",
+                            "notes":  ""
+                        }
+                      ],
+                      "notes":  "Automatic Prompt."
+                  },
+                  {
+                      "step_id":  "S2-A06",
+                      "screenshot":  "../aa/s2/chatgpt-mobile/06-pop-up.jpg",
+                      "problems":  [
+                        {    
+                            "what_happened":  "Pop up notifications create distractions.",
+                            "severity":  2,
+                            "guidelines":  [
+                                            "G3"
+                                            ],
+                            "evidence":  "../aa/s2/chatgpt-mobile/06-pop-up.jpg",
+                            "notes":  ""
+                        }
+                      ],
+                      "notes":  "Pop Up for notifications."
+                  },
+                  {
+                      "step_id":  "S2-A07",
+                      "screenshot":  "../aa/s2/chatgpt-mobile/07-response.jpg",
+                      "problems":  [],
+                      "notes":  "Response generated."
+                  },
+                  {
+                      "step_id":  "S2-A08",
+                      "screenshot":  "../aa/s2/chatgpt-mobile/08-knowledge-check.jpg",
+                      "problems":  [
+                        {    "what_happened":  "Knowledge check not required, it is supposed to be a study plan not an questionnaire. ",
+                                           "severity":  1,
+                                           "guidelines":  [
+                                                              "G4"
+                                                          ],
+                                           "evidence":  "../aa/s2/chatgpt-mobile/10-response-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                      ],
+                      "notes":  "Knowledge Check."
+                  },
+                  {
+                      "step_id":  "S2-A09",
+                      "screenshot":  "../aa/s2/chatgpt-mobile/09-progress-check.jpg",
+                      "problems":  [],
+                      "notes":  "Progress Checklist."
+                  },
+                  {
+                      "step_id":  "S2-A10",
+                      "screenshot":  "../aa/s2/chatgpt-mobile/10-response-bottom.jpg",
+                      "problems":  [
+                                       {
+                                           "what_happened":  "The checklist reports 0 of 15 completed and provides no in-place way to mark topics complete.",
+                                           "severity":  2,
+                                           "guidelines":  [
+                                                              "G16",
+                                                              "G4"
+                                                          ],
+                                           "evidence":  "../aa/s2/chatgpt-mobile/10-response-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                                   ],
+                      "notes":  "Kind of usable."
+                  }
+              ]
+}

@@ -1,0 +1,72 @@
+﻿{
+    "run":  {
+                "evaluator_id":  "AA",
+                "scenario_id":  "S2",
+                "platform_name":  "Gemini",
+                "platform_type":  "mobile",
+                "date":  "03-12-2026",
+                "product_version":  "",
+                "account_state":  "logged_in",
+                "interface_language":  "en"
+            },
+    "steps":  [
+                  {
+                      "step_id":  "S2-A01",
+                      "screenshot":  "../aa/s2/gemini-mobile/01-open.jpg",
+                      "problems":  [],
+                      "notes":  "Captured mobile state: Open.'Where should we start?' Example prompts shown."
+                  },
+                  {
+                      "step_id":  "S2-A02",
+                      "screenshot":  "../aa/s2/gemini-mobile/02-attachfile.jpg",
+                      "problems":  [],
+                      "notes":  "Click on '+' to Attachfile."
+                  },
+                  {
+                      "step_id":  "S2-A03",
+                      "screenshot":  "../aa/s2/gemini-mobile/03-prompt.jpg",
+                      "problems":  [],
+                      "notes":  "Prompt written."
+                  },
+                  {
+                      "step_id":  "S2-A04",
+                      "screenshot":  "../aa/s2/gemini-mobile/04-response.jpg",
+                      "problems":  [],
+                      "notes":  "Response generated."
+                  },
+                  {
+                      "step_id":  "S2-A05",
+                      "screenshot":  "../aa/s2/gemini-mobile/05-response-bottom.jpg",
+                      "problems":  [
+                                        {
+                                           "what_happened":  "The question is asked in the  response, additional prompt is not shown. ",
+                                           "severity":  2,
+                                           "guidelines":  [
+                                                              "G1"
+                                                          ],
+                                           "evidence":  "../aa/s2/gemini-mobile/05-response-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                      ],
+                      "notes":  " Question asked at the bottom of the response."
+                  },
+                  {
+                      "step_id":  "S2-A06",
+                      "screenshot":  "../aa/s2/gemini-mobile/06-map-again.jpg",
+                      "problems":  [],
+                      "notes":  "Additional prompt written."
+                  },
+                  {
+                      "step_id":  "S2-A07",
+                      "screenshot":  "../aa/s2/gemini-mobile/07-response-pt2.jpg",
+                      "problems":  [],
+                      "notes":  " Response Pt2 generated."
+                  },
+                  {
+                      "step_id":  "S2-A08",
+                      "screenshot":  "../aa/s2/gemini-mobile/08-response-pt2-bottom.jpg",
+                      "problems":  [],
+                      "notes":  "Usable, kind of."
+                  }
+              ]
+}

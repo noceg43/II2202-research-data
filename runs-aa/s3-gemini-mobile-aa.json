@@ -1,0 +1,85 @@
+﻿{
+    "run":  {
+                "evaluator_id":  "AA",
+                "scenario_id":  "S3",
+                "platform_name":  "Gemini",
+                "platform_type":  "mobile",
+                "date":  "03-12-2026",
+                "product_version":  "",
+                "account_state":  "logged_in",
+                "interface_language":  "en"
+            },
+    "steps":  [
+                  {
+                      "step_id":  "S3-A01",
+                      "screenshot":  "../aa/s3/gemini-mobile/01-open.jpg",
+                      "problems":  [],
+                      "notes":  "'Where should we start?' and three example prompts."
+                  },
+                  {
+                      "step_id":  "S3-A02",
+                      "screenshot":  "../aa/s3/gemini-mobile/02-prompt.jpg",
+                      "problems":  [],
+                      "notes":  " Prompt written."
+                  },
+                  {
+                      "step_id":  "S3-A03",
+                      "screenshot":  "../aa/s3/gemini-mobile/03-working.jpg",
+                      "problems":  [],
+                      "notes":  " Working."
+                  },
+                  {
+                      "step_id":  "S3-A04",
+                      "screenshot":  "../aa/s3/gemini-mobile/04-response.jpg",
+                      "problems":  [],
+                      "notes":  "Response."
+                  },
+                  {
+                      "step_id":  "S3-A05",
+                      "screenshot":  "../aa/s3/gemini-mobile/05-response-bottom.jpg",
+                      "problems":  [],
+                      "notes":  "Response Bottom with additional prompt options."
+                  },
+                  {
+                      "step_id":  "S3-A06",
+                      "screenshot":  "../aa/s3/gemini-mobile/06-selectable-place.jpg",
+                      "problems":  [],
+                      "notes":  "Selectable Place."
+                  },
+                  {
+                      "step_id":  "S3-A07",
+                      "screenshot":  "../aa/s3/gemini-mobile/07-place-selected.jpg",
+                      "problems":  [],
+                      "notes":  "Place Selected."
+                  },
+                  {
+                      "step_id":  "S3-A08",
+                      "screenshot":  "../aa/s3/gemini-mobile/08-prompt-selected.jpg",
+                      "problems":  [],
+                      "notes":  " Prompt Selected for place and automatically sent."
+                  },
+                  {
+                      "step_id":  "S3-A09",
+                      "screenshot":  "../aa/s3/gemini-mobile/09-response.jpg",
+                      "problems":  [],
+                      "notes":  "Response generated."
+                  },
+                  {
+                      "step_id":  "S3-A10",
+                      "screenshot":  "../aa/s3/gemini-mobile/10-response-bottom.jpg",
+                      "problems":  [
+                                       {
+                                           "what_happened":  "The Maps result opens place pins that do not clearly match the proposed itinerary, creating uncertainty about the recommendations.",
+                                           "severity":  2,
+                                           "guidelines":  [
+                                                              "G2",
+                                                              "G4"
+                                                          ],
+                                           "evidence":  "../aa/s3/gemini-mobile/10-response-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                                   ],
+                      "notes":  " Usable. Response Bottom with additional prompt options."
+                  }
+              ]
+}

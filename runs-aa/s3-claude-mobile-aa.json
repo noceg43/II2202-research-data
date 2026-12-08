@@ -1,0 +1,60 @@
+﻿{
+    "run":  {
+                "evaluator_id":  "AA",
+                "scenario_id":  "S3",
+                "platform_name":  "Claude",
+                "platform_type":  "mobile",
+                "date":  "03-12-2026",
+                "product_version":  "free plan",
+                "account_state":  "logged_in",
+                "interface_language":  "en"
+            },
+    "steps":  [
+                  {
+                      "step_id":  "S3-A01",
+                      "screenshot":  "../aa/s3/claude-mobile/01-open.jpg",
+                      "problems":  [],
+                      "notes":  " 'Back at it, Kim.'"
+                  },
+                  {
+                      "step_id":  "S3-A02",
+                      "screenshot":  "../aa/s3/claude-mobile/02-prompt.jpg",
+                      "problems":  [],
+                      "notes":  "Prompt written."
+                  },
+                  {
+                      "step_id":  "S3-A03",
+                      "screenshot":  "../aa/s3/claude-mobile/03-working.jpg",
+                      "problems":  [],
+                      "notes":  " Working."
+                  },
+                  {
+                      "step_id":  "S3-A04",
+                      "screenshot":  "../aa/s3/claude-mobile/04-still-working.jpg",
+                      "problems":  [],
+                      "notes":  "Still Working."
+                  },
+                  {
+                      "step_id":  "S3-A05",
+                      "screenshot":  "../aa/s3/claude-mobile/05-response.jpg",
+                      "problems":  [],
+                      "notes":  "Response generated."
+                  },
+                  {
+                      "step_id":  "S3-A06",
+                      "screenshot":  "../aa/s3/claude-mobile/06-response-bottom.jpg",
+                      "problems":  [
+                                       {
+                                           "what_happened":  "The answer clearly labels estimated costs and uncertainty, but it does not provide a direct source or live-price link for the train estimate.",
+                                           "severity":  2,
+                                           "guidelines":  [
+                                                              "G2"
+                                                          ],
+                                           "evidence":  "../aa/s3/claude-mobile/06-response-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                                   ],
+                      "notes":  "Barely usable."
+                  }
+              ]
+}

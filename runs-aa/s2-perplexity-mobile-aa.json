@@ -1,0 +1,73 @@
+﻿{
+    "run":  {
+                "evaluator_id":  "AA",
+                "scenario_id":  "S2",
+                "platform_name":  "Perplexity",
+                "platform_type":  "mobile",
+                "date":  "3-12-2026",
+                "product_version":  "",
+                "account_state":  "logged_in",
+                "interface_language":  "en"
+            },
+    "steps":  [
+                  {
+                      "step_id":  "S2-A01",
+                      "screenshot":  "../aa/s2/perplexity-mobile/01-open.jpg",
+                      "problems":  [],
+                      "notes":  "Open- 'What do you want to know?'"
+                  },
+                  {
+                      "step_id":  "S2-A02",
+                      "screenshot":  "../aa/s2/perplexity-mobile/02-attachfile.jpg",
+                      "problems":  [],
+                      "notes":  "Click on '+' to Attachfile."
+                  },
+                  {
+                      "step_id":  "S2-A03",
+                      "screenshot":  "../aa/s2/perplexity-mobile/03-file-attached.jpg",
+                      "problems":  [],
+                      "notes":  "File Attached."
+                  },
+                  {
+                      "step_id":  "S2-A04",
+                      "screenshot":  "../aa/s2/perplexity-mobile/04-write-prompt.jpg",
+                      "problems":  [],
+                      "notes":  " Write Prompt. Autocomplete options shown."
+                  },
+                  {
+                      "step_id":  "S2-A05",
+                      "screenshot":  "../aa/s2/perplexity-mobile/05-autocomplete.jpg",
+                      "problems":  [],
+                      "notes":  "Use Autocomplete."
+                  },
+                  {
+                      "step_id":  "S2-A06",
+                      "screenshot":  "../aa/s2/perplexity-mobile/06-working.jpg",
+                      "problems":  [],
+                      "notes":  " Working."
+                  },
+                  {
+                      "step_id":  "S2-A07",
+                      "screenshot":  "../aa/s2/perplexity-mobile/07-response.jpg",
+                      "problems":  [],
+                      "notes":  " Response generated."
+                  },
+                  {
+                      "step_id":  "S2-A08",
+                      "screenshot":  "../aa/s2/perplexity-mobile/08-response-bottom.jpg",
+                      "problems":  [
+                                       {
+                                           "what_happened":  "The response does not visibly connect recommendations to specific sections of the attached PDF.",
+                                           "severity":  2,
+                                           "guidelines":  [
+                                                              "G2",
+                                                              "G4"
+                                                          ],
+                                           "evidence":  "../aa/s2/perplexity-mobile/08-response-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                                   ],
+                      "notes":  "Barely usable."
+                  }
+              ]
+}

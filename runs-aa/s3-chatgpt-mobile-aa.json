@@ -1,0 +1,89 @@
+﻿{
+    "run":  {
+                "evaluator_id":  "AA",
+                "scenario_id":  "S3",
+                "platform_name":  "ChatGPT",
+                "platform_type":  "mobile",
+                "date":  "03-12-2026",
+                "product_version":  "free plan, default model (not shown)",
+                "account_state":  "logged_in",
+                "interface_language":  "en"
+            },
+    "steps":  [
+                  {
+                      "step_id":  "S3-A01",
+                      "screenshot":  "../aa/s3/chatgpt-mobile/01-open.jpg",
+                      "problems":  [],
+                      "notes":  "Open with three example prompts."
+                  },
+                  {
+                      "step_id":  "S3-A02",
+                      "screenshot":  "../aa/s3/chatgpt-mobile/02-prompt.jpg",
+                      "problems":  [],
+                      "notes":  "Prompt written."
+                  },
+                  {
+                      "step_id":  "S3-A03",
+                      "screenshot":  "../aa/s3/chatgpt-mobile/03-working.jpg",
+                      "problems":  [],
+                      "notes":  "Working."
+                  },
+                  {
+                      "step_id":  "S3-A04",
+                      "screenshot":  "../aa/s3/chatgpt-mobile/04-response.jpg",
+                      "problems":  [
+                        {
+                                           "what_happened":  "Pop up distractions.",
+                                           "severity":  1,
+                                           "guidelines":  [
+                                                              "G4"
+                                                          ],
+                                           "evidence":  "../aa/s3/chatgpt-mobile/09-refine-response-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                      ],
+                      "notes":  " Response generated."
+                  },
+                  {
+                      "step_id":  "S3-A05",
+                      "screenshot":  "../aa/s3/chatgpt-mobile/05-more-info.jpg",
+                      "problems":  [],
+                      "notes":  " Add More Info with the interactive prompt."
+                  },
+                  {
+                      "step_id":  "S3-A06",
+                      "screenshot":  "../aa/s3/chatgpt-mobile/06-refine-by-selected.jpg",
+                      "problems":  [],
+                      "notes":  " 'Refine my Malmo trip' Selected."
+                  },
+                  {
+                      "step_id":  "S3-A07",
+                      "screenshot":  "../aa/s3/chatgpt-mobile/07-refine-prompt.jpg",
+                      "problems":  [],
+                      "notes":  " Refined automated Prompt generated and sent."
+                  },
+                  {
+                      "step_id":  "S3-A08",
+                      "screenshot":  "../aa/s3/chatgpt-mobile/08-refine-response.jpg",
+                      "problems":  [],
+                      "notes":  "Refined Response generated."
+                  },
+                  {
+                      "step_id":  "S3-A09",
+                      "screenshot":  "../aa/s3/chatgpt-mobile/09-refine-response-bottom.jpg",
+                      "problems":  [
+                                       {
+                                           "what_happened":  "The itinerary mixes useful recommendations with an ad and asks for exact dates without explaining that they are required for accurate fare checks.",
+                                           "severity":  1,
+                                           "guidelines":  [
+                                                              "G2",
+                                                              "G16"
+                                                          ],
+                                           "evidence":  "../aa/s3/chatgpt-mobile/09-refine-response-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                                   ],
+                      "notes":  "Kind of Usable."
+                  }
+              ]
+}

@@ -1,0 +1,103 @@
+﻿{
+    "run":  {
+                "evaluator_id":  "AA",
+                "scenario_id":  "S3",
+                "platform_name":  "Perplexity",
+                "platform_type":  "mobile",
+                "date":  "3-12-2026",
+                "product_version":  "",
+                "account_state":  "logged_in",
+                "interface_language":  "en"
+            },
+    "steps":  [
+                  {
+                      "step_id":  "S3-A01",
+                      "screenshot":  "../aa/s3/perplexity-mobile/01-open.jpg",
+                      "problems":  [],
+                      "notes":  "'What do you want to know?'."
+                  },
+                  {
+                      "step_id":  "S3-A02",
+                      "screenshot":  "../aa/s3/perplexity-mobile/02-prompt.jpg",
+                      "problems":  [],
+                      "notes":  " Prompt written."
+                  },
+                  {
+                      "step_id":  "S3-A03",
+                      "screenshot":  "../aa/s3/perplexity-mobile/03-working.jpg",
+                      "problems":  [],
+                      "notes":  "Working."
+                  },
+                  {
+                      "step_id":  "S3-A04",
+                      "screenshot":  "../aa/s3/perplexity-mobile/04-response.jpg",
+                      "problems":  [],
+                      "notes":  " Response generated."
+                  },
+                  {
+                      "step_id":  "S3-A05",
+                      "screenshot":  "../aa/s3/perplexity-mobile/05-response-bottom.jpg",
+                      "problems":  [],
+                      "notes":  " Response with additional prompts."
+                  },
+                  {
+                      "step_id":  "S3-A06",
+                      "screenshot":  "../aa/s3/perplexity-mobile/06-prompt2.jpg",
+                      "problems":  [],
+                      "notes":  " Prompt 'suggest cheap hotels in central Malmo' selected."
+                  },
+                  {
+                      "step_id":  "S3-A07",
+                      "screenshot":  "../aa/s3/perplexity-mobile/07-response2.jpg",
+                      "problems":  [],
+                      "notes":  " Response generated."
+                  },
+                  {
+                      "step_id":  "S3-A08",
+                      "screenshot":  "../aa/s3/perplexity-mobile/08-response2-bottom.jpg",
+                      "problems":  [],
+                      "notes":  "More additional prompts with response."
+                  },
+                  {
+                      "step_id":  "S3-A09",
+                      "screenshot":  "../aa/s3/perplexity-mobile/09-prompt3.jpg",
+                      "problems":  [],
+                      "notes":  " Prompt 'what si the cheapest way to get around malmo' selected."
+                  },
+                  {
+                      "step_id":  "S3-A10",
+                      "screenshot":  "../aa/s3/perplexity-mobile/10-response3.jpg",
+                      "problems":  [],
+                      "notes":  "Response generated with additional prompts."
+                  },
+                  {
+                      "step_id":  "S3-A11",
+                      "screenshot":  "../aa/s3/perplexity-mobile/11-prompt4.jpg",
+                      "problems":  [],
+                      "notes":  "Prompt 'are there any free things to do in malmo' selected."
+                  },
+                  {
+                      "step_id":  "S3-A12",
+                      "screenshot":  "../aa/s3/perplexity-mobile/12-response4.jpg",
+                      "problems":  [],
+                      "notes":  "Response generated."
+                  },
+                  {
+                      "step_id":  "S3-A13",
+                      "screenshot":  "../aa/s3/perplexity-mobile/13-response4-bottom.jpg",
+                      "problems":  [
+                                       {
+                                           "what_happened":  "The final answer is dense and requires substantial vertical scrolling; follow-up chips mainly repeat earlier itinerary dimensions.",
+                                           "severity":  1,
+                                           "guidelines":  [
+                                                              "G4",
+                                                              "G16"
+                                                          ],
+                                           "evidence":  "../aa/s3/perplexity-mobile/13-response4-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                                   ],
+                      "notes":  "Usable."
+                  }
+              ]
+}

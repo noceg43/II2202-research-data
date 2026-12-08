@@ -1,0 +1,100 @@
+﻿{
+    "run":  {
+                "evaluator_id":  "AA",
+                "scenario_id":  "S2",
+                "platform_name":  "Claude",
+                "platform_type":  "mobile",
+                "date":  "03-12-2026",
+                "product_version":  "Sonnet 5.5, Medium",
+                "account_state":  "logged_in",
+                "interface_language":  "en"
+            },
+    "steps":  [
+                  {
+                      "step_id":  "S2-A01",
+                      "screenshot":  "../aa/s2/claude-mobile/01-open.jpg",
+                      "problems":  [],
+                      "notes":  "Captured mobile state: Open. 'Back at it, Kim'"
+                  },
+                  {
+                      "step_id":  "S2-A02",
+                      "screenshot":  "../aa/s2/claude-mobile/02-attachfile.jpg",
+                      "problems":  [],
+                      "notes":  "Click on '+' to add file."
+                  },
+                  {
+                      "step_id":  "S2-A03",
+                      "screenshot":  "../aa/s2/claude-mobile/03-select-file.jpg",
+                      "problems":  [],
+                      "notes":  "Choose file."
+                  },
+                  {
+                      "step_id":  "S2-A04",
+                      "screenshot":  "../aa/s2/claude-mobile/04-file-attached.jpg",
+                      "problems":  [],
+                      "notes":  "File Attached."
+                  },
+                  {
+                      "step_id":  "S2-A05",
+                      "screenshot":  "../aa/s2/claude-mobile/05-prompt.jpg",
+                      "problems":  [],
+                      "notes":  " Prompt written."
+                  },
+                  {
+                      "step_id":  "S2-A06",
+                      "screenshot":  "../aa/s2/claude-mobile/06-working.jpg",
+                      "problems":  [],
+                      "notes":  "Working."
+                  },
+                  {
+                      "step_id":  "S2-A07",
+                      "screenshot":  "../aa/s2/claude-mobile/07-response.jpg",
+                      "problems":  [],
+                      "notes":  " Response generated."
+                  },
+                  {
+                      "step_id":  "S2-A08",
+                      "screenshot":  "../aa/s2/claude-mobile/08-response-bottom.jpg",
+                      "problems":  [
+                                        {
+                                           "what_happened":  "No additional prompts. Plan generated according to current date instead of a study plan for the entire syllabus",
+                                           "severity":  2,
+                                           "guidelines":  [
+                                                              "G1","G16"
+                                                          ],
+                                           "evidence":  "../aa/s2/claude-mobile/11-response-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                      ],
+                      "notes":  "Response Bottom."
+                  },
+                  {
+                      "step_id":  "S2-A09",
+                      "screenshot":  "../aa/s2/claude-mobile/09-prompt-pt2.jpg",
+                      "problems":  [],
+                      "notes":  "Prompt Pt2. "
+                  },
+                  {
+                      "step_id":  "S2-A10",
+                      "screenshot":  "../aa/s2/claude-mobile/10-response.jpg",
+                      "problems":  [],
+                      "notes":  " Response generated."
+                  },
+                  {
+                      "step_id":  "S2-A11",
+                      "screenshot":  "../aa/s2/claude-mobile/11-response-bottom.jpg",
+                      "problems":  [
+                                       {
+                                           "what_happened":  "The study plan is text-heavy on the narrow mobile screen, with dense sections that make quick scanning difficult.",
+                                           "severity":  1,
+                                           "guidelines":  [
+                                                              "G4"
+                                                          ],
+                                           "evidence":  "../aa/s2/claude-mobile/11-response-bottom.jpg",
+                                           "notes":  ""
+                                       }
+                                   ],
+                      "notes":  "Usable."
+                  }
+              ]
+}
